@@ -1,0 +1,232 @@
+# LoL Charades Content Validation Report
+
+- Generated at: `2026-12-09T09:37:48.543636+00:00`
+- Mode: `applied`
+
+## Summary
+
+- Original categories: 64
+- Final categories: 25
+- Original prompts: 4973
+- Final prompts: 2832
+- Exact duplicates removed: 1586
+- Near duplicates removed: 80
+- Semantic duplicates removed: 0
+- Invalid prompts removed: 48
+- Weak prompts rewritten: 23
+- Prompts moved: 427
+- Categories merged: 39
+- Categories retired: 0
+
+## Category Summary
+
+- Bollywood Movies (`bollywood_hits`): 144 -> 186 [kept]
+- Kollywood Movies (`kollywood_hits`): 59 -> 110 [kept]
+- Tollywood Heroes (`tollywood_heroes`): 57 -> 56 [kept]
+- Hindi Punch Dialogues (`hindi_punches`): 50 -> 367 [kept]
+- Nature & Wildlife (`nature_wild`): 58 -> 0 [merged]
+- Animal Kingdom (`animals_wild`): 73 -> 105 [kept]
+- Iconic Punch Dialogues (`indian_punches`): 69 -> 0 [merged]
+- Sports World (`pro_sports`): 75 -> 121 [kept]
+- Global Cuisines (`global_cuisines`): 137 -> 211 [kept]
+- Modern Tech & Gadgets (`tech_modern`): 71 -> 69 [kept]
+- Mythology & Legends (`mythology_epic`): 78 -> 148 [kept]
+- Indian Cinema Hits (`indian_cinema`): 105 -> 13 [kept]
+- Global Icons (`global_celebrities`): 76 -> 137 [kept]
+- Punch Dialogues (`punch_lines`): 70 -> 0 [merged]
+- Global Cuisines (`global_food`): 71 -> 0 [merged]
+- Mythological Tales (`mythology_charades`): 85 -> 0 [merged]
+- Bollywood Hits (`bollywood_movies`): 87 -> 0 [merged]
+- Kollywood Stars (`kollywood_heroes`): 79 -> 117 [kept]
+- Tamil Punchlines (`tamil_punch_dialogues`): 60 -> 0 [merged]
+- Funny Situations (`funny_situations`): 175 -> 269 [kept]
+- Kollywood Heroes (`kollywood_stars`): 146 -> 0 [merged]
+- Tamil Punch Dialogues (`tamil_punch`): 174 -> 203 [kept]
+- Sports Arena (`sports_arena`): 63 -> 0 [merged]
+- Cuisine Delights (`delicious_bites`): 79 -> 0 [merged]
+- Global Landmarks (`world_traveler`): 75 -> 109 [kept]
+- Inner Feelings (`deep_emotions`): 77 -> 83 [kept]
+- Indian Cinema Classics (`indian_cinema_classics`): 60 -> 0 [merged]
+- Global Cinema Stars (`global_icons`): 100 -> 0 [merged]
+- Iconic Punchlines (`legendary_punchlines`): 50 -> 0 [merged]
+- Funny Life Situations (`everyday_vignettes`): 50 -> 0 [merged]
+- Animals & Nature (`natural_world`): 50 -> 0 [merged]
+- Mythology Legends (`mythology_tales`): 94 -> 0 [merged]
+- Tamil Punch Dialogues (`tamil_dialogues`): 72 -> 0 [merged]
+- Action Hero (`physical_actions`): 47 -> 0 [merged]
+- Culinary Delights (`culinary_delights`): 130 -> 0 [merged]
+- Bollywood Hits (`bollywood_classics`): 105 -> 0 [merged]
+- Professional Life (`professional_chaos`): 40 -> 33 [kept]
+- Famous Landmarks (`global_wonders`): 49 -> 0 [merged]
+- Feeling It (`human_emotions`): 40 -> 0 [merged]
+- Telugu Punch Dialogues (`telugu_punches`): 70 -> 53 [kept]
+- Funny Situations (`funny_daily_life`): 60 -> 0 [merged]
+- Kollywood Legends (`tamil_heroes`): 78 -> 0 [merged]
+- Hindi Punch Dialogues (`hindi_punchlines`): 73 -> 0 [merged]
+- Daily Actions (`daily_actions`): 130 -> 121 [kept]
+- Sports Arena (`sports_world`): 79 -> 0 [merged]
+- Food Delights (`food_delights`): 78 -> 0 [merged]
+- Kollywood Hits (`kollywood_classics`): 71 -> 0 [merged]
+- Mythology Legends (`indian_mythology`): 71 -> 0 [merged]
+- Modern Life (`tech_modern_lifestyle`): 70 -> 59 [kept]
+- Hindi Punchlines (`hindi_punch_lines`): 70 -> 0 [merged]
+- Kollywood Classics (`kollywood_movies`): 69 -> 0 [merged]
+- Tollywood Blockbusters (`tollywood_movies`): 69 -> 60 [kept]
+- Mollywood Gems (`mollywood_movies`): 67 -> 64 [kept]
+- Hollywood Stars (`hollywood_actors`): 71 -> 13 [kept]
+- Iconic Punchlines (`famous_punch_dialogues`): 60 -> 0 [merged]
+- Indian Cinema Classics (`indian_cinema_hits`): 59 -> 0 [merged]
+- Epic Punchlines (`iconic_dialogues`): 106 -> 0 [merged]
+- Funny Situations (`everyday_scenarios`): 50 -> 0 [merged]
+- Famous Landmarks (`world_wonders`): 59 -> 0 [merged]
+- Adventure Jobs (`adventure_professions`): 59 -> 58 [kept]
+- Bollywood Blockbusters (`bollywood_flicks`): 74 -> 0 [merged]
+- Nature and Science (`nature_wonders`): 70 -> 67 [kept]
+- Screen Legends (`legendary_stars`): 71 -> 0 [merged]
+- Famous Landmarks (`global_landmarks`): 59 -> 0 [merged]
+
+## Merged Categories
+
+- `bollywood_movies` (Bollywood Hits) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.79)
+- `bollywood_classics` (Bollywood Hits) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.86)
+- `bollywood_flicks` (Bollywood Blockbusters) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=68.4, overlap=0.82)
+- `kollywood_classics` (Kollywood Hits) -> `kollywood_hits` (Kollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.51)
+- `kollywood_movies` (Kollywood Classics) -> `kollywood_hits` (Kollywood Movies): Overlapping theme merged into survivor (title_sim=70.6, overlap=0.75)
+- `kollywood_stars` (Kollywood Heroes) -> `kollywood_heroes` (Kollywood Stars): Overlapping theme merged into survivor (title_sim=77.4, overlap=0.78)
+- `tamil_heroes` (Kollywood Legends) -> `kollywood_heroes` (Kollywood Stars): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.83)
+- `indian_cinema_classics` (Indian Cinema Classics) -> `indian_cinema` (Indian Cinema Hits): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.72)
+- `indian_cinema_hits` (Indian Cinema Classics) -> `indian_cinema` (Indian Cinema Hits): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.80)
+- `hindi_punchlines` (Hindi Punch Dialogues) -> `hindi_punches` (Hindi Punch Dialogues): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.36)
+- `hindi_punch_lines` (Hindi Punchlines) -> `hindi_punches` (Hindi Punch Dialogues): Overlapping theme merged into survivor (title_sim=75.7, overlap=0.23)
+- `tamil_punch_dialogues` (Tamil Punchlines) -> `tamil_punch` (Tamil Punch Dialogues): Overlapping theme merged into survivor (title_sim=75.7, overlap=0.28)
+- `tamil_dialogues` (Tamil Punch Dialogues) -> `tamil_punch` (Tamil Punch Dialogues): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.38)
+- `punch_lines` (Punch Dialogues) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=81.1, overlap=0.22)
+- `legendary_punchlines` (Iconic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=76.9, overlap=0.10)
+- `famous_punch_dialogues` (Iconic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=76.9, overlap=0.17)
+- `iconic_dialogues` (Epic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=59.5, overlap=0.22)
+- `global_food` (Global Cuisines) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.86)
+- `delicious_bites` (Cuisine Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=58.1, overlap=0.65)
+- `culinary_delights` (Culinary Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=37.5, overlap=0.78)
+- `food_delights` (Food Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=28.6, overlap=0.79)
+- `mythology_charades` (Mythological Tales) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.49)
+- `mythology_tales` (Mythology Legends) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=89.5, overlap=0.74)
+- `indian_mythology` (Mythology Legends) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=89.5, overlap=0.87)
+- `everyday_vignettes` (Funny Life Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=86.5, overlap=0.16)
+- `funny_daily_life` (Funny Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.25)
+- `everyday_scenarios` (Funny Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.32)
+- `nature_wild` (Nature & Wildlife) -> `animals_wild` (Animal Kingdom): Overlapping theme merged into survivor (title_sim=36.4, overlap=0.64)
+- `natural_world` (Animals & Nature) -> `animals_wild` (Animal Kingdom): Overlapping theme merged into survivor (title_sim=56.2, overlap=0.78)
+- `sports_arena` (Sports Arena) -> `pro_sports` (Sports World): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.60)
+- `sports_world` (Sports Arena) -> `pro_sports` (Sports World): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.71)
+- `global_wonders` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.90)
+- `world_wonders` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.64)
+- `global_landmarks` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.86)
+- `human_emotions` (Feeling It) -> `deep_emotions` (Inner Feelings): Overlapping theme merged into survivor (title_sim=75.0, overlap=0.82)
+- `global_icons` (Global Cinema Stars) -> `global_celebrities` (Global Icons): Overlapping theme merged into survivor (title_sim=64.5, overlap=0.74)
+- `legendary_stars` (Screen Legends) -> `global_celebrities` (Global Icons): Overlapping theme merged into survivor (title_sim=30.8, overlap=0.49)
+- `physical_actions` (Action Hero) -> `daily_actions` (Daily Actions): Overlapping theme merged into survivor (title_sim=58.3, overlap=0.09)
+- `indian_punches` (Iconic Punch Dialogues) -> `hindi_punches` (Hindi Punch Dialogues): High title & content similarity (title_sim=88.4, overlap=0.25)
+
+## Manual Review Required
+
+- [bollywood_hits] `Badlapur` (vs `Badla`): Offline mode: ambiguous pair retained and flagged for review.
+- [bollywood_hits] `Masaan` (vs `Maidaan`): Offline mode: ambiguous pair retained and flagged for review.
+- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): Offline mode: ambiguous pair retained and flagged for review.
+- [bollywood_hits] `Pink` (vs `Piku`): Offline mode: ambiguous pair retained and flagged for review.
+- [bollywood_hits] `Mardaani` (vs `Maidaan`): Offline mode: ambiguous pair retained and flagged for review.
+- [bollywood_hits] `Shaan` (vs `Masaan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Kaththi` (vs `Kaithi`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Kaala` (vs `Kabali`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Nayakan` (vs `Nayagan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Saroja` (vs `Roja`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Agni Natchathiram` (vs `Panchathanthiram`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Ayan` (vs `Anniyan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_hits] `Kaadhal` (vs `Kaadhalan`): Offline mode: ambiguous pair retained and flagged for review.
+- [tollywood_heroes] `Krishna` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
+- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Main jahaan khada hota` (vs `Hum jahan khade hote`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Teja main hoon mark idhar` (vs `Teja main hoon mark`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Tumse na ho payega` (vs `Beta tumse na ho payega`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Zindagi badi honi chahiye` (vs `Babumoshai zindagi badi honi chahiye`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Babumoshai zindagi badi honi` (vs `Babumoshai zindagi badi honi chahiye`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Beta tumse na ho` (vs `Beta tumse na ho payega`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Zindagi jhandwa phir bhi` (vs `Zindagi jhandwa`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Lights` (vs `Fight`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Magadheera` (vs `Dheera`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Thappad se darr nahi lagta` (vs `Thappad se darr nahi`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Action stance` (vs `Acting style`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Enna kodumai sar idhu` (vs `Enna kodumai`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Hasta la vista baby` (vs `Hasta la vista`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `I am the one` (vs `Kitne aadmi the`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `I love you 3000` (vs `I love you`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Basanti in kutton ke` (vs `Basanti in kutton ke saamne`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Enna kodumai sir idhu` (vs `Enna kodumai`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Gabbar Singh dialogue` (vs `Gabbar Singh`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `I am the king` (vs `Kitne aadmi the`): Offline mode: ambiguous pair retained and flagged for review.
+- [hindi_punches] `Teja main hoon` (vs `Teja main hoon mark`): Offline mode: ambiguous pair retained and flagged for review.
+- [animals_wild] `Horse` (vs `Seahorse`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Boxing` (vs `Bowling`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Coach` (vs `Catch`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Kickboxing` (vs `Boxing`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Rowing` (vs `Bowling`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Skiing` (vs `Sailing`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Squash` (vs `Smash`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Skating` (vs `Skiing`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Skydiving` (vs `Diving`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Snowboarding` (vs `Skateboarding`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Softball` (vs `Football`): Offline mode: ambiguous pair retained and flagged for review.
+- [pro_sports] `Racket` (vs `Cricket`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Chapati` (vs `Chai`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Cheesecake` (vs `Cheese`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Hamburger` (vs `Burger`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Tacos` (vs `Nachos`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Tea` (vs `Steak`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Bao` (vs `Bacon`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Cake` (vs `Cupcake`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Chappathi` (vs `Chapati`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Corn` (vs `Popcorn`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Khichdi` (vs `Kimchi`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Avial` (vs `Caviar`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_cuisines] `Papad` (vs `Papaya`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Brahma` (vs `Bhima`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Karna` (vs `Arjuna`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Rama` (vs `Brahma`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Varuna` (vs `Arjuna`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Yama` (vs `Rama`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Asura` (vs `Apsara`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Bhishma` (vs `Bhima`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Gandharva` (vs `Gandhari`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Indrajit` (vs `Indra`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Kurma` (vs `Kubera`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Lakshmana` (vs `Lakshmi`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Shani` (vs `Shakuni`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Surya` (vs `Asura`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Vali` (vs `Kali`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Valmiki` (vs `Vali`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Kamadeva` (vs `Sahadeva`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Radha` (vs `Brahma`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Shanidev` (vs `Sahadeva`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Vyasa` (vs `Yaksha`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Amba` (vs `Rama`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Ambika` (vs `Amba`): Offline mode: ambiguous pair retained and flagged for review.
+- [mythology_epic] `Shesha Naga` (vs `Sheshnag`): Offline mode: ambiguous pair retained and flagged for review.
+- [indian_cinema] `Kabali` (vs `Kaala`): Offline mode: ambiguous pair retained and flagged for review.
+- [indian_cinema] `Kaththi` (vs `Kaithi`): Offline mode: ambiguous pair retained and flagged for review.
+- [global_celebrities] `Samantha` (vs `Salman Khan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Sarathkumar` (vs `Ajith Kumar`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Srikanth` (vs `Rajinikanth`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Vikranth` (vs `Srikanth`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Vimal` (vs `Vemal`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Vishal` (vs `Vimal`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Krishna` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Manikandan` (vs `Manivannan`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Nassar` (vs `Nasser`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Prabhas` (vs `Prabhu`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Radhika` (vs `Radha`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Ramya Krishnan` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
+- [kollywood_heroes] `Samantha` (vs `Salman Khan`): Offline mode: ambiguous pair retained and flagged for review.
+- ... and 105 more (see JSON report)

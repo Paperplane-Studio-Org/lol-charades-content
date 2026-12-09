@@ -155,3 +155,10 @@ cython_debug/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Local virtualenvs and pipeline intermediates/backups
+.venv/
+backups/
+category.backup.json
+generated_candidates.json
+*.json.tmp

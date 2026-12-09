@@ -30,14 +30,19 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install google-genai python-dotenv requests
+          pip install -r requirements.txt
 
-      - name: Generate and Update Content
+      - name: Generate Candidate Content
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         run: |
-          # Execute the generation script
-          python scripts/generate_categories.py
+          python generate_categories.py --generate-new
+
+      - name: Validate, Deduplicate, and Curate Content
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: |
+          python validate_categories.py --merge-generated --report --use-gemini
 
       - name: Commit and Push Changes
         run: |
@@ -46,9 +51,9 @@ jobs:
           git config --local user.name "LOL Charades Bot"
           
           # Check for changes
-          if [[ -n "$(git status --porcelain category.json metadata.json)" ]]; then
+          if [[ -n "$(git status --porcelain category.json metadata.json reports/)" ]]; then
             echo "Changes detected, committing..."
-            git add category.json metadata.json
+            git add category.json metadata.json reports/
             git commit -m "chore: auto-refresh charades content [$(date +'%Y-%m-%d')]"
             
             # Push changes to main branch
