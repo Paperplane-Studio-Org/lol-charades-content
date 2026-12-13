@@ -1,232 +1,159 @@
 # LoL Charades Content Validation Report
 
-- Generated at: `2026-12-09T09:37:48.543636+00:00`
+- Generated at: `2026-12-13T16:32:17.359040+00:00`
 - Mode: `applied`
 
 ## Summary
 
-- Original categories: 64
+- Original categories: 25
 - Final categories: 25
-- Original prompts: 4973
-- Final prompts: 2832
-- Exact duplicates removed: 1586
-- Near duplicates removed: 80
-- Semantic duplicates removed: 0
-- Invalid prompts removed: 48
-- Weak prompts rewritten: 23
-- Prompts moved: 427
-- Categories merged: 39
+- Original prompts: 2832
+- Final prompts: 2873
+- Exact duplicates removed: 0
+- Near duplicates removed: 4
+- Semantic duplicates removed: 49
+- Invalid prompts removed: 0
+- Weak prompts rewritten: 0
+- Prompts moved: 34
+- Categories merged: 5
 - Categories retired: 0
 
 ## Category Summary
 
-- Bollywood Movies (`bollywood_hits`): 144 -> 186 [kept]
-- Kollywood Movies (`kollywood_hits`): 59 -> 110 [kept]
-- Tollywood Heroes (`tollywood_heroes`): 57 -> 56 [kept]
-- Hindi Punch Dialogues (`hindi_punches`): 50 -> 367 [kept]
-- Nature & Wildlife (`nature_wild`): 58 -> 0 [merged]
-- Animal Kingdom (`animals_wild`): 73 -> 105 [kept]
-- Iconic Punch Dialogues (`indian_punches`): 69 -> 0 [merged]
-- Sports World (`pro_sports`): 75 -> 121 [kept]
-- Global Cuisines (`global_cuisines`): 137 -> 211 [kept]
-- Modern Tech & Gadgets (`tech_modern`): 71 -> 69 [kept]
-- Mythology & Legends (`mythology_epic`): 78 -> 148 [kept]
-- Indian Cinema Hits (`indian_cinema`): 105 -> 13 [kept]
-- Global Icons (`global_celebrities`): 76 -> 137 [kept]
-- Punch Dialogues (`punch_lines`): 70 -> 0 [merged]
-- Global Cuisines (`global_food`): 71 -> 0 [merged]
-- Mythological Tales (`mythology_charades`): 85 -> 0 [merged]
-- Bollywood Hits (`bollywood_movies`): 87 -> 0 [merged]
-- Kollywood Stars (`kollywood_heroes`): 79 -> 117 [kept]
-- Tamil Punchlines (`tamil_punch_dialogues`): 60 -> 0 [merged]
-- Funny Situations (`funny_situations`): 175 -> 269 [kept]
-- Kollywood Heroes (`kollywood_stars`): 146 -> 0 [merged]
-- Tamil Punch Dialogues (`tamil_punch`): 174 -> 203 [kept]
-- Sports Arena (`sports_arena`): 63 -> 0 [merged]
-- Cuisine Delights (`delicious_bites`): 79 -> 0 [merged]
-- Global Landmarks (`world_traveler`): 75 -> 109 [kept]
-- Inner Feelings (`deep_emotions`): 77 -> 83 [kept]
-- Indian Cinema Classics (`indian_cinema_classics`): 60 -> 0 [merged]
-- Global Cinema Stars (`global_icons`): 100 -> 0 [merged]
-- Iconic Punchlines (`legendary_punchlines`): 50 -> 0 [merged]
-- Funny Life Situations (`everyday_vignettes`): 50 -> 0 [merged]
-- Animals & Nature (`natural_world`): 50 -> 0 [merged]
-- Mythology Legends (`mythology_tales`): 94 -> 0 [merged]
-- Tamil Punch Dialogues (`tamil_dialogues`): 72 -> 0 [merged]
-- Action Hero (`physical_actions`): 47 -> 0 [merged]
-- Culinary Delights (`culinary_delights`): 130 -> 0 [merged]
-- Bollywood Hits (`bollywood_classics`): 105 -> 0 [merged]
-- Professional Life (`professional_chaos`): 40 -> 33 [kept]
-- Famous Landmarks (`global_wonders`): 49 -> 0 [merged]
-- Feeling It (`human_emotions`): 40 -> 0 [merged]
-- Telugu Punch Dialogues (`telugu_punches`): 70 -> 53 [kept]
-- Funny Situations (`funny_daily_life`): 60 -> 0 [merged]
-- Kollywood Legends (`tamil_heroes`): 78 -> 0 [merged]
-- Hindi Punch Dialogues (`hindi_punchlines`): 73 -> 0 [merged]
-- Daily Actions (`daily_actions`): 130 -> 121 [kept]
-- Sports Arena (`sports_world`): 79 -> 0 [merged]
-- Food Delights (`food_delights`): 78 -> 0 [merged]
-- Kollywood Hits (`kollywood_classics`): 71 -> 0 [merged]
-- Mythology Legends (`indian_mythology`): 71 -> 0 [merged]
-- Modern Life (`tech_modern_lifestyle`): 70 -> 59 [kept]
-- Hindi Punchlines (`hindi_punch_lines`): 70 -> 0 [merged]
-- Kollywood Classics (`kollywood_movies`): 69 -> 0 [merged]
-- Tollywood Blockbusters (`tollywood_movies`): 69 -> 60 [kept]
-- Mollywood Gems (`mollywood_movies`): 67 -> 64 [kept]
-- Hollywood Stars (`hollywood_actors`): 71 -> 13 [kept]
-- Iconic Punchlines (`famous_punch_dialogues`): 60 -> 0 [merged]
-- Indian Cinema Classics (`indian_cinema_hits`): 59 -> 0 [merged]
-- Epic Punchlines (`iconic_dialogues`): 106 -> 0 [merged]
-- Funny Situations (`everyday_scenarios`): 50 -> 0 [merged]
-- Famous Landmarks (`world_wonders`): 59 -> 0 [merged]
-- Adventure Jobs (`adventure_professions`): 59 -> 58 [kept]
-- Bollywood Blockbusters (`bollywood_flicks`): 74 -> 0 [merged]
-- Nature and Science (`nature_wonders`): 70 -> 67 [kept]
-- Screen Legends (`legendary_stars`): 71 -> 0 [merged]
-- Famous Landmarks (`global_landmarks`): 59 -> 0 [merged]
+- Bollywood Movies (`bollywood_hits`): 186 -> 186 [kept]
+- Kollywood Movies (`kollywood_hits`): 110 -> 110 [kept]
+- Tollywood Heroes (`tollywood_heroes`): 56 -> 77 [kept]
+- Hindi Punch Dialogues (`hindi_punches`): 367 -> 352 [kept]
+- Animal Kingdom (`animals_wild`): 105 -> 105 [kept]
+- Sports World (`pro_sports`): 121 -> 121 [kept]
+- Global Cuisines (`global_cuisines`): 211 -> 209 [kept]
+- Modern Tech & Gadgets (`tech_modern`): 69 -> 69 [kept]
+- Mythology & Legends (`mythology_epic`): 148 -> 147 [kept]
+- Indian Cinema Hits (`indian_cinema`): 13 -> 15 [kept]
+- Global Icons (`global_celebrities`): 137 -> 137 [kept]
+- Kollywood Stars (`kollywood_heroes`): 117 -> 111 [kept]
+- Funny Situations (`funny_situations`): 269 -> 254 [kept]
+- Tamil Punch Dialogues (`tamil_punch`): 203 -> 189 [kept]
+- Global Landmarks (`world_traveler`): 109 -> 109 [kept]
+- Inner Feelings (`deep_emotions`): 83 -> 83 [kept]
+- Professional Life (`professional_chaos`): 33 -> 61 [kept]
+- Telugu Punch Dialogues (`telugu_punches`): 53 -> 76 [kept]
+- Daily Actions (`daily_actions`): 121 -> 120 [kept]
+- Modern Life (`tech_modern_lifestyle`): 59 -> 80 [kept]
+- Tollywood Blockbusters (`tollywood_movies`): 60 -> 60 [kept]
+- Mollywood Gems (`mollywood_movies`): 64 -> 64 [kept]
+- Hollywood Stars (`hollywood_actors`): 13 -> 13 [kept]
+- Adventure Jobs (`adventure_professions`): 58 -> 58 [kept]
+- Nature and Science (`nature_wonders`): 67 -> 67 [kept]
 
 ## Merged Categories
 
-- `bollywood_movies` (Bollywood Hits) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.79)
-- `bollywood_classics` (Bollywood Hits) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.86)
-- `bollywood_flicks` (Bollywood Blockbusters) -> `bollywood_hits` (Bollywood Movies): Overlapping theme merged into survivor (title_sim=68.4, overlap=0.82)
-- `kollywood_classics` (Kollywood Hits) -> `kollywood_hits` (Kollywood Movies): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.51)
-- `kollywood_movies` (Kollywood Classics) -> `kollywood_hits` (Kollywood Movies): Overlapping theme merged into survivor (title_sim=70.6, overlap=0.75)
-- `kollywood_stars` (Kollywood Heroes) -> `kollywood_heroes` (Kollywood Stars): Overlapping theme merged into survivor (title_sim=77.4, overlap=0.78)
-- `tamil_heroes` (Kollywood Legends) -> `kollywood_heroes` (Kollywood Stars): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.83)
-- `indian_cinema_classics` (Indian Cinema Classics) -> `indian_cinema` (Indian Cinema Hits): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.72)
-- `indian_cinema_hits` (Indian Cinema Classics) -> `indian_cinema` (Indian Cinema Hits): Overlapping theme merged into survivor (title_sim=80.0, overlap=0.80)
-- `hindi_punchlines` (Hindi Punch Dialogues) -> `hindi_punches` (Hindi Punch Dialogues): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.36)
-- `hindi_punch_lines` (Hindi Punchlines) -> `hindi_punches` (Hindi Punch Dialogues): Overlapping theme merged into survivor (title_sim=75.7, overlap=0.23)
-- `tamil_punch_dialogues` (Tamil Punchlines) -> `tamil_punch` (Tamil Punch Dialogues): Overlapping theme merged into survivor (title_sim=75.7, overlap=0.28)
-- `tamil_dialogues` (Tamil Punch Dialogues) -> `tamil_punch` (Tamil Punch Dialogues): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.38)
-- `punch_lines` (Punch Dialogues) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=81.1, overlap=0.22)
-- `legendary_punchlines` (Iconic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=76.9, overlap=0.10)
-- `famous_punch_dialogues` (Iconic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=76.9, overlap=0.17)
-- `iconic_dialogues` (Epic Punchlines) -> `indian_punches` (Iconic Punch Dialogues): Overlapping theme merged into survivor (title_sim=59.5, overlap=0.22)
-- `global_food` (Global Cuisines) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.86)
-- `delicious_bites` (Cuisine Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=58.1, overlap=0.65)
-- `culinary_delights` (Culinary Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=37.5, overlap=0.78)
-- `food_delights` (Food Delights) -> `global_cuisines` (Global Cuisines): Overlapping theme merged into survivor (title_sim=28.6, overlap=0.79)
-- `mythology_charades` (Mythological Tales) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.49)
-- `mythology_tales` (Mythology Legends) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=89.5, overlap=0.74)
-- `indian_mythology` (Mythology Legends) -> `mythology_epic` (Mythology & Legends): Overlapping theme merged into survivor (title_sim=89.5, overlap=0.87)
-- `everyday_vignettes` (Funny Life Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=86.5, overlap=0.16)
-- `funny_daily_life` (Funny Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.25)
-- `everyday_scenarios` (Funny Situations) -> `funny_situations` (Funny Situations): Overlapping theme merged into survivor (title_sim=100.0, overlap=0.32)
-- `nature_wild` (Nature & Wildlife) -> `animals_wild` (Animal Kingdom): Overlapping theme merged into survivor (title_sim=36.4, overlap=0.64)
-- `natural_world` (Animals & Nature) -> `animals_wild` (Animal Kingdom): Overlapping theme merged into survivor (title_sim=56.2, overlap=0.78)
-- `sports_arena` (Sports Arena) -> `pro_sports` (Sports World): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.60)
-- `sports_world` (Sports Arena) -> `pro_sports` (Sports World): Overlapping theme merged into survivor (title_sim=66.7, overlap=0.71)
-- `global_wonders` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.90)
-- `world_wonders` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.64)
-- `global_landmarks` (Famous Landmarks) -> `world_traveler` (Global Landmarks): Overlapping theme merged into survivor (title_sim=68.8, overlap=0.86)
-- `human_emotions` (Feeling It) -> `deep_emotions` (Inner Feelings): Overlapping theme merged into survivor (title_sim=75.0, overlap=0.82)
-- `global_icons` (Global Cinema Stars) -> `global_celebrities` (Global Icons): Overlapping theme merged into survivor (title_sim=64.5, overlap=0.74)
-- `legendary_stars` (Screen Legends) -> `global_celebrities` (Global Icons): Overlapping theme merged into survivor (title_sim=30.8, overlap=0.49)
-- `physical_actions` (Action Hero) -> `daily_actions` (Daily Actions): Overlapping theme merged into survivor (title_sim=58.3, overlap=0.09)
-- `indian_punches` (Iconic Punch Dialogues) -> `hindi_punches` (Hindi Punch Dialogues): High title & content similarity (title_sim=88.4, overlap=0.25)
+- `tollywood_heroes` (Tollywood Heroes) -> `tollywood_heroes` (Tollywood Heroes): Merged matching category ID
+- `indian_cinema` (Indian Cinema Hits) -> `indian_cinema` (Indian Cinema Hits): Merged matching category ID
+- `professional_chaos` (Professional Life) -> `professional_chaos` (Professional Life): Merged matching category ID
+- `telugu_punches` (Telugu Punch Dialogues) -> `telugu_punches` (Telugu Punch Dialogues): Merged matching category ID
+- `tech_modern_lifestyle` (Modern Life) -> `tech_modern_lifestyle` (Modern Life): Merged matching category ID
 
 ## Manual Review Required
 
-- [bollywood_hits] `Badlapur` (vs `Badla`): Offline mode: ambiguous pair retained and flagged for review.
-- [bollywood_hits] `Masaan` (vs `Maidaan`): Offline mode: ambiguous pair retained and flagged for review.
-- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): Offline mode: ambiguous pair retained and flagged for review.
-- [bollywood_hits] `Pink` (vs `Piku`): Offline mode: ambiguous pair retained and flagged for review.
-- [bollywood_hits] `Mardaani` (vs `Maidaan`): Offline mode: ambiguous pair retained and flagged for review.
-- [bollywood_hits] `Shaan` (vs `Masaan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Kaththi` (vs `Kaithi`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Kaala` (vs `Kabali`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Nayakan` (vs `Nayagan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Saroja` (vs `Roja`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Agni Natchathiram` (vs `Panchathanthiram`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Ayan` (vs `Anniyan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_hits] `Kaadhal` (vs `Kaadhalan`): Offline mode: ambiguous pair retained and flagged for review.
-- [tollywood_heroes] `Krishna` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
-- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Main jahaan khada hota` (vs `Hum jahan khade hote`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Teja main hoon mark idhar` (vs `Teja main hoon mark`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Tumse na ho payega` (vs `Beta tumse na ho payega`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Zindagi badi honi chahiye` (vs `Babumoshai zindagi badi honi chahiye`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Babumoshai zindagi badi honi` (vs `Babumoshai zindagi badi honi chahiye`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Beta tumse na ho` (vs `Beta tumse na ho payega`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Zindagi jhandwa phir bhi` (vs `Zindagi jhandwa`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Lights` (vs `Fight`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Magadheera` (vs `Dheera`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Thappad se darr nahi lagta` (vs `Thappad se darr nahi`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Action stance` (vs `Acting style`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Enna kodumai sar idhu` (vs `Enna kodumai`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Hasta la vista baby` (vs `Hasta la vista`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `I am the one` (vs `Kitne aadmi the`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `I love you 3000` (vs `I love you`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Basanti in kutton ke` (vs `Basanti in kutton ke saamne`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Enna kodumai sir idhu` (vs `Enna kodumai`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Gabbar Singh dialogue` (vs `Gabbar Singh`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `I am the king` (vs `Kitne aadmi the`): Offline mode: ambiguous pair retained and flagged for review.
-- [hindi_punches] `Teja main hoon` (vs `Teja main hoon mark`): Offline mode: ambiguous pair retained and flagged for review.
-- [animals_wild] `Horse` (vs `Seahorse`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Boxing` (vs `Bowling`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Coach` (vs `Catch`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Kickboxing` (vs `Boxing`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Rowing` (vs `Bowling`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Skiing` (vs `Sailing`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Squash` (vs `Smash`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Skating` (vs `Skiing`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Skydiving` (vs `Diving`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Snowboarding` (vs `Skateboarding`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Softball` (vs `Football`): Offline mode: ambiguous pair retained and flagged for review.
-- [pro_sports] `Racket` (vs `Cricket`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Chapati` (vs `Chai`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Cheesecake` (vs `Cheese`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Hamburger` (vs `Burger`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Tacos` (vs `Nachos`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Tea` (vs `Steak`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Bao` (vs `Bacon`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Cake` (vs `Cupcake`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Chappathi` (vs `Chapati`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Corn` (vs `Popcorn`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Khichdi` (vs `Kimchi`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Avial` (vs `Caviar`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_cuisines] `Papad` (vs `Papaya`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Brahma` (vs `Bhima`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Karna` (vs `Arjuna`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Rama` (vs `Brahma`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Varuna` (vs `Arjuna`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Yama` (vs `Rama`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Asura` (vs `Apsara`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Bhishma` (vs `Bhima`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Gandharva` (vs `Gandhari`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Indrajit` (vs `Indra`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Kurma` (vs `Kubera`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Lakshmana` (vs `Lakshmi`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Shani` (vs `Shakuni`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Surya` (vs `Asura`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Vali` (vs `Kali`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Valmiki` (vs `Vali`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Kamadeva` (vs `Sahadeva`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Radha` (vs `Brahma`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Shanidev` (vs `Sahadeva`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Vyasa` (vs `Yaksha`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Amba` (vs `Rama`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Ambika` (vs `Amba`): Offline mode: ambiguous pair retained and flagged for review.
-- [mythology_epic] `Shesha Naga` (vs `Sheshnag`): Offline mode: ambiguous pair retained and flagged for review.
-- [indian_cinema] `Kabali` (vs `Kaala`): Offline mode: ambiguous pair retained and flagged for review.
-- [indian_cinema] `Kaththi` (vs `Kaithi`): Offline mode: ambiguous pair retained and flagged for review.
-- [global_celebrities] `Samantha` (vs `Salman Khan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Sarathkumar` (vs `Ajith Kumar`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Srikanth` (vs `Rajinikanth`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Vikranth` (vs `Srikanth`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Vimal` (vs `Vemal`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Vishal` (vs `Vimal`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Krishna` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Manikandan` (vs `Manivannan`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Nassar` (vs `Nasser`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Prabhas` (vs `Prabhu`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Radhika` (vs `Radha`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Ramya Krishnan` (vs `Balakrishna`): Offline mode: ambiguous pair retained and flagged for review.
-- [kollywood_heroes] `Samantha` (vs `Salman Khan`): Offline mode: ambiguous pair retained and flagged for review.
-- ... and 105 more (see JSON report)
+- [bollywood_hits] `Badlapur` (vs `Badla`): These are two distinct Indian films with different plots, titles, and thematic associations.
+- [bollywood_hits] `Mardaani` (vs `Maidaan`): These are two distinct Indian films; 'Maidaan' relates to sports/football, while 'Mardaani' relates to crime/action.
+- [bollywood_hits] `Masaan` (vs `Maidaan`): These are two distinct Indian films with completely different genres and subjects.
+- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): These are two films in the same franchise; while they share characters, they are separate cinematic entries with different plot lines.
+- [bollywood_hits] `Pink` (vs `Piku`): These are two distinct Indian films with unrelated themes and narratives.
+- [bollywood_hits] `Shaan` (vs `Masaan`): These are two distinct Indian films; one is a contemporary drama and the other is a classic action film.
+- [bollywood_hits] `Shaitaan` (vs `Shaan`): These are two distinct Indian films; while they sound somewhat similar, the concepts and genres are unrelated.
+- [kollywood_hits] `Ayan` (vs `Anniyan`): Two distinct Tamil films with completely different plots, genres, and characters.
+- [kollywood_hits] `Kabali` (vs `Kaala`): Both are iconic Rajinikanth gangster films directed by Pa. Ranjith, but represent unique acting prompts based on their specific character arcs.
+- [kollywood_hits] `Kadhalan` (vs `Kaadhal`): Different films with distinct narratives; only share similar phonetics in the title.
+- [kollywood_hits] `Kaththi` (vs `Kaithi`): Two distinct action films with very different central premises and acting motifs.
+- [kollywood_hits] `Nayagan` (vs `Ayan`): Ayan is a heist/action film; Nayagan is a classic crime drama. No thematic overlap.
+- [kollywood_hits] `Nayakan` (vs `Ayan`): Same reasoning as index 4; the spelling variation of 'Nayakan' does not change the distinct film identity.
+- [kollywood_hits] `Panchathanthiram` (vs `Agni Natchathiram`): Agni Natchathiram is an action-drama; Panchathanthiram is a comedy. Completely different acting prompts.
+- [kollywood_hits] `Raayan` (vs `Ayan`): Phonetically similar titles, but the movies have unrelated plots and character profiles.
+- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Both are significant Tamil films, but they belong to different genres and cultural settings.
+- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): These are two distinct Indian film actors with different public personas and mannerisms, despite sharing a common name suffix.
+- [tollywood_heroes] `Krishna` (vs `Balakrishna`): Balakrishna is a famous actor known for specific high-energy tropes, while Krishna is a mythological deity; they represent entirely different charades concepts.
+- [tollywood_heroes] `Ramakrishna` (vs `Balakrishna`): Balakrishna is a modern-day actor, whereas Ramakrishna refers to a 19th-century spiritual leader; the acting prompts for these would be completely different.
+- [hindi_punches] `Action stance` (vs `Acting style`): Acting style refers to a performance technique, while action stance refers to a specific physical posture.
+- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): These are distinct pop culture references ('Dhaakad' song vs 'Dhak Dhak' song).
+- [hindi_punches] `I love you 3000` (vs `I love you`): While both express love, 'I love you 3000' is a specific, distinct pop culture reference distinct from a general romantic statement.
+- [hindi_punches] `Kitne aadmi the` (vs `I am the king`): Unrelated movie dialogues from completely different contexts.
+- [hindi_punches] `Lights` (vs `Fight`): Completely different actions (conflict vs illumination).
+- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Both are Rajinikanth-related, but 'style' implies a mannerism while 'entry' implies a specific scene of walking onto screen.
+- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): Completely unrelated dialogue snippets from different films.
+- [animals_wild] `Seahorse` (vs `Horse`): While both share the name 'horse', they represent vastly different physical movements and scales (a terrestrial mammal versus a small, vertical aquatic creature), leading to distinct charade acting techniques.
+- [pro_sports] `Boxing` (vs `Bowling`): These are two entirely distinct sports involving different equipment and physical motions.
+- [pro_sports] `Coach` (vs `Catch`): These are distinct actions/roles with no conceptual overlap.
+- [pro_sports] `Kickboxing` (vs `Boxing`): Both are combat sports, but the physical acting prompts differ significantly due to the inclusion of leg strikes in one.
+- [pro_sports] `Racket` (vs `Cricket`): Cricket is a sport, while a racket is a piece of sports equipment; the actions are fundamentally different.
+- [pro_sports] `Rowing` (vs `Bowling`): Bowling involves rolling a ball down a lane; rowing involves pulling oars in water.
+- [pro_sports] `Skiing` (vs `Sailing`): Sailing involves water and wind equipment; skiing involves snow and slopes.
+- [pro_sports] `Skydiving` (vs `Diving`): Both involve a 'diving' motion, but one is a water sport and the other is an airborne sport with a parachute.
+- [pro_sports] `Snowboarding` (vs `Skateboarding`): Both are board-based sports with similar body stance and balance, but they occur on distinct surfaces (concrete vs snow).
+- [pro_sports] `Softball` (vs `Football`): These are two distinct ball games with different rules and physical acting mechanics.
+- [pro_sports] `Squash` (vs `Smash`): Smash is a broad action verb, whereas Squash is a specific racket sport.
+- [global_cuisines] `Bao` (vs `Bacon`): Bacon is a breakfast meat; Bao is a steamed bun. Entirely different culinary concepts.
+- [global_cuisines] `Caviar` (vs `Avial`): Avial is a South Indian vegetable stew; Caviar is fish roe.
+- [global_cuisines] `Chapati` (vs `Chai`): Chai is a beverage; Chapati is a flatbread.
+- [global_cuisines] `Cupcake` (vs `Cake`): Both are baked desserts, but a standard cake and a small cupcake imply different physical acting gestures.
+- [global_cuisines] `Kimchi` (vs `Khichdi`): Khichdi is a rice and lentil porridge; Kimchi is fermented cabbage.
+- [global_cuisines] `Pancake` (vs `Cake`): Both are cake-based, but pancakes involve flipping on a griddle while cakes involve baking/slicing.
+- [global_cuisines] `Papaya` (vs `Papad`): Papad is a thin, crisp disc; Papaya is a fruit.
+- [global_cuisines] `Popcorn` (vs `Corn`): Corn on the cob is a vegetable; popcorn involves the popping action and eating a snack.
+- [global_cuisines] `Tea` (vs `Steak`): Steak is a cut of meat; Tea is a liquid beverage.
+- [mythology_epic] `Ambika` (vs `Amba`): These are distinct mythological figures with different identities and stories.
+- [mythology_epic] `Asura` (vs `Apsara`): Apsara (celestial nymph) and Asura (demon) are opposites in nature and mythology.
+- [mythology_epic] `Bhishma` (vs `Bhima`): Two entirely separate characters from the Mahabharata.
+- [mythology_epic] `Brahma` (vs `Bhima`): Bhima is a Pandava prince; Brahma is the Creator deity.
+- [mythology_epic] `Gandharva` (vs `Gandhari`): Gandhari is a human queen; Gandharvas are celestial beings.
+- [mythology_epic] `Indrajit` (vs `Indra`): Indra is the king of gods; Indrajit is a demon prince (son of Ravana).
+- [mythology_epic] `Karna` (vs `Arjuna`): Two distinct heroic figures/rivals in the Mahabharata.
+- [mythology_epic] `Kurma` (vs `Kubera`): Kubera is the god of wealth; Kurma is the tortoise avatar of Vishnu.
+- [mythology_epic] `Lakshmi` (vs `Lakshmana`): Lakshmana is a human prince; Lakshmi is a supreme goddess.
+- [mythology_epic] `Radha` (vs `Brahma`): Brahma is a creator deity; Radha is a divine consort.
+- [mythology_epic] `Rama` (vs `Amba`): Amba is a specific character from the Mahabharata; Rama is the avatar of Vishnu.
+- [mythology_epic] `Sahadeva` (vs `Kamadeva`): Kamadeva is the god of love; Sahadeva is one of the Pandava brothers.
+- [mythology_epic] `Shani` (vs `Shakuni`): Shakuni is a villainous character; Shani is a celestial deity/planet.
+- [mythology_epic] `Shanidev` (vs `Sahadeva`): Sahadeva is a Pandava brother; Shanidev is the deity of Saturn.
+- [mythology_epic] `Surya` (vs `Asura`): Asura (demon) and Surya (sun god) are distinct entities.
+- [mythology_epic] `Vali` (vs `Kali`): Kali is a goddess/demoness; Vali is a monkey king.
+- [mythology_epic] `Valmiki` (vs `Vali`): Vali is a monkey king; Valmiki is the author of the Ramayana.
+- [mythology_epic] `Varaha` (vs `Radha`): Radha is a divine consort; Varaha is the boar avatar of Vishnu.
+- [mythology_epic] `Varuna` (vs `Arjuna`): Arjuna is a human warrior; Varuna is a cosmic deity of water/oceans.
+- [mythology_epic] `Yaksha` (vs `Vyasa`): Vyasa is a sage; Yaksha is a class of nature spirit.
+- [mythology_epic] `Yama` (vs `Amba`): Amba is a female character; Yama is the god of death.
+- [kollywood_heroes] `Jayasurya` (vs `Jayaram`): Two distinct South Indian actors with different public personas.
+- [kollywood_heroes] `Manivannan` (vs `Manikandan`): Two distinct South Indian actors with different public personas.
+- [kollywood_heroes] `Sivakumar` (vs `Sasikumar`): Two distinct South Indian actors from different generations/styles.
+- [kollywood_heroes] `Suriya Sivakumar` (vs `Sasikumar`): Sasikumar (director/actor) and Suriya Sivakumar are distinct individuals.
+- [kollywood_heroes] `Vikranth` (vs `Vijayakanth`): Vijayakanth and Vikranth are two distinct actors with different acting styles.
+- [kollywood_heroes] `Vishal` (vs `Vimal`): Two distinct South Indian actors.
+- [funny_situations] `Awkward wave back` (vs `Awkward wave`): Initiating a wave vs. responding to one are distinct social interactions.
+- [funny_situations] `Getting haircut gone wrong` (vs `Getting haircut`): A standard haircut is a neutral experience, while a 'gone wrong' scenario requires expressive frustration/shock.
+- [funny_situations] `Opening champagne bottle wrong` (vs `Opening a champagne bottle`): Standard vs. comedic/failed performance require different emotional portrayals.
+- [funny_situations] `Painting a wall` (vs `Catching a ball`): Completely unrelated activities.
+- [funny_situations] `Petting a dog` (vs `Getting a wedgie`): Completely unrelated activities.
+- [funny_situations] `Putting on a tie` (vs `Cutting own hair`): Completely unrelated activities.
+- [funny_situations] `Spilling coffee on shirt` (vs `Spilling coffee`): Spilling coffee is a general action; spilling on a shirt adds a specific, more intense reaction element.
+- [funny_situations] `Surprise party fail` (vs `Surprise party`): A general surprise party is a happy scene; a 'fail' version changes the tone entirely.
+- [funny_situations] `Talking to self` (vs `Caught talking to self`): Being caught changes the context from internal monologue to social embarrassment.
+- [funny_situations] `Waking up late for work` (vs `Waking up late`): Waking up late is a physical state; late for work adds a specific sense of urgency/panic.
+- [tamil_punch] `Appo` (vs `Appa`): Appa (Father) and Appo (Then) are distinct linguistic concepts.
+- [tamil_punch] `Edhukku` (vs `Edhu`): Edhu (What/Which) and Edhukku (Why) represent different questions.
+- [tamil_punch] `Enna solra` (vs `Enna Da Solra`): One is an expression of shock/incredulity, the other a general question.
+- [tamil_punch] `Ennatha solla` (vs `Enna Da Solra`): Asking 'What are you saying' vs 'What is there to say' are different conversational beats.
+- [tamil_punch] `Eppo` (vs `Appo`): Appo (Then) and Eppo (When) are different temporal markers.
+- [tamil_punch] `Ippo` (vs `Appo`): Appo (Then) and Ippo (Now) are opposite time markers.
+- [tamil_punch] `Kedi` (vs `Epdi`): Epdi (How) and Kedi (Villain/Rascal) are completely unrelated concepts.
+- [tamil_punch] `Nanba` (vs `Namban`): Namban (Believer) vs Nanba (Friend).
+- [tamil_punch] `Nanbenda` (vs `Nanba`): Nanba (Friend) vs Nanbenda (Friendship).
+- [tamil_punch] `Poi` (vs `Po`): Po (Go) and Poi (Lie/Going) have different primary meanings.
+- [tamil_punch] `Poidu` (vs `Poi`): Poi (Lie) and Poidu (Go away/Finish it).
+- [tamil_punch] `Semme` (vs `Semma`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- [tamil_punch] `Seri` (vs `Sari`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- [tamil_punch] `Summa` (vs `Semma`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- [tamil_punch] `Summa adhirudhu illa` (vs `Summa adhirudhu`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- [tamil_punch] `Suriya` (vs `Sura`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- [tamil_punch] `Thalaivar Mass` (vs `Enna thalaiva`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
+- ... and 25 more (see JSON report)
