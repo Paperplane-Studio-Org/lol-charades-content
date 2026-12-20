@@ -1,29 +1,22 @@
 {
-  "generated_at": "2026-12-13T16:32:17.359040+00:00",
+  "generated_at": "2026-12-20T08:39:25.089499+00:00",
   "dry_run": false,
   "summary": {
     "original_categories": 25,
-    "final_categories": 25,
-    "original_prompts": 2832,
-    "final_prompts": 2873,
-    "exact_duplicates_removed": 0,
-    "near_duplicates_removed": 4,
-    "semantic_duplicates_removed": 49,
+    "final_categories": 27,
+    "original_prompts": 2873,
+    "final_prompts": 3007,
+    "exact_duplicates_removed": 1,
+    "near_duplicates_removed": 0,
+    "semantic_duplicates_removed": 8,
     "invalid_prompts_removed": 0,
     "prompts_rewritten": 0,
-    "prompts_moved": 34,
-    "categories_merged": 5,
+    "prompts_moved": 59,
+    "categories_merged": 3,
     "categories_retired": 0,
-    "manual_review_count": 125
+    "manual_review_count": 117
   },
   "categories_merged": [
-    {
-      "retired_id": "tollywood_heroes",
-      "retired_title": "Tollywood Heroes",
-      "survivor_id": "tollywood_heroes",
-      "survivor_title": "Tollywood Heroes",
-      "reason": "Merged matching category ID"
-    },
     {
       "retired_id": "indian_cinema",
       "retired_title": "Indian Cinema Hits",
@@ -32,24 +25,17 @@
       "reason": "Merged matching category ID"
     },
     {
-      "retired_id": "professional_chaos",
-      "retired_title": "Professional Life",
-      "survivor_id": "professional_chaos",
-      "survivor_title": "Professional Life",
+      "retired_id": "hollywood_actors",
+      "retired_title": "Hollywood Stars",
+      "survivor_id": "hollywood_actors",
+      "survivor_title": "Hollywood Stars",
       "reason": "Merged matching category ID"
     },
     {
-      "retired_id": "telugu_punches",
-      "retired_title": "Telugu Punch Dialogues",
-      "survivor_id": "telugu_punches",
-      "survivor_title": "Telugu Punch Dialogues",
-      "reason": "Merged matching category ID"
-    },
-    {
-      "retired_id": "tech_modern_lifestyle",
-      "retired_title": "Modern Life",
-      "survivor_id": "tech_modern_lifestyle",
-      "survivor_title": "Modern Life",
+      "retired_id": "adventure_professions",
+      "retired_title": "Adventure Jobs",
+      "survivor_id": "adventure_professions",
+      "survivor_title": "Adventure Jobs",
       "reason": "Merged matching category ID"
     }
   ],
@@ -72,14 +58,14 @@
     {
       "id": "tollywood_heroes",
       "title": "Tollywood Heroes",
-      "before": 56,
+      "before": 77,
       "after": 77,
       "status": "kept"
     },
     {
       "id": "hindi_punches",
       "title": "Hindi Punch Dialogues",
-      "before": 367,
+      "before": 352,
       "after": 352,
       "status": "kept"
     },
@@ -100,7 +86,7 @@
     {
       "id": "global_cuisines",
       "title": "Global Cuisines",
-      "before": 211,
+      "before": 209,
       "after": 209,
       "status": "kept"
     },
@@ -114,15 +100,15 @@
     {
       "id": "mythology_epic",
       "title": "Mythology & Legends",
-      "before": 148,
+      "before": 147,
       "after": 147,
       "status": "kept"
     },
     {
       "id": "indian_cinema",
       "title": "Indian Cinema Hits",
-      "before": 13,
-      "after": 15,
+      "before": 15,
+      "after": 16,
       "status": "kept"
     },
     {
@@ -135,22 +121,22 @@
     {
       "id": "kollywood_heroes",
       "title": "Kollywood Stars",
-      "before": 117,
+      "before": 111,
       "after": 111,
       "status": "kept"
     },
     {
       "id": "funny_situations",
       "title": "Funny Situations",
-      "before": 269,
+      "before": 254,
       "after": 254,
       "status": "kept"
     },
     {
       "id": "tamil_punch",
       "title": "Tamil Punch Dialogues",
-      "before": 203,
-      "after": 189,
+      "before": 189,
+      "after": 181,
       "status": "kept"
     },
     {
@@ -170,28 +156,28 @@
     {
       "id": "professional_chaos",
       "title": "Professional Life",
-      "before": 33,
+      "before": 61,
       "after": 61,
       "status": "kept"
     },
     {
       "id": "telugu_punches",
       "title": "Telugu Punch Dialogues",
-      "before": 53,
+      "before": 76,
       "after": 76,
       "status": "kept"
     },
     {
       "id": "daily_actions",
       "title": "Daily Actions",
-      "before": 121,
+      "before": 120,
       "after": 120,
       "status": "kept"
     },
     {
       "id": "tech_modern_lifestyle",
       "title": "Modern Life",
-      "before": 59,
+      "before": 80,
       "after": 80,
       "status": "kept"
     },
@@ -213,14 +199,14 @@
       "id": "hollywood_actors",
       "title": "Hollywood Stars",
       "before": 13,
-      "after": 13,
+      "after": 15,
       "status": "kept"
     },
     {
       "id": "adventure_professions",
       "title": "Adventure Jobs",
       "before": 58,
-      "after": 58,
+      "after": 80,
       "status": "kept"
     },
     {
@@ -229,241 +215,249 @@
       "before": 67,
       "after": 67,
       "status": "kept"
+    },
+    {
+      "id": "indian_festivals",
+      "title": "Festivals & Celebrations",
+      "before": 0,
+      "after": 58,
+      "status": "added"
+    },
+    {
+      "id": "cartoons_animation",
+      "title": "Cartoons & Anime",
+      "before": 0,
+      "after": 59,
+      "status": "added"
     }
   ],
   "manual_review": [
     {
       "category": "bollywood_hits",
       "item": "Badlapur",
-      "reason": "These are two distinct Indian films with different plots, titles, and thematic associations.",
+      "reason": "These are two distinct Indian films with different thematic contents, despite a slight phonetic similarity.",
       "candidate_match": "Badla"
     },
     {
       "category": "bollywood_hits",
       "item": "Mardaani",
-      "reason": "These are two distinct Indian films; 'Maidaan' relates to sports/football, while 'Mardaani' relates to crime/action.",
+      "reason": "These are distinct films with completely different plotlines and themes (sports drama vs. crime thriller).",
       "candidate_match": "Maidaan"
     },
     {
       "category": "bollywood_hits",
       "item": "Masaan",
-      "reason": "These are two distinct Indian films with completely different genres and subjects.",
+      "reason": "These are two completely unrelated films with different cultural and thematic contexts.",
       "candidate_match": "Maidaan"
     },
     {
       "category": "bollywood_hits",
       "item": "Phir Hera Pheri",
-      "reason": "These are two films in the same franchise; while they share characters, they are separate cinematic entries with different plot lines.",
+      "reason": "These are two films in the same franchise; while the branding is related, they represent distinct acting prompts due to different plot points and ensemble casts.",
       "candidate_match": "Hera Pheri"
     },
     {
       "category": "bollywood_hits",
       "item": "Pink",
-      "reason": "These are two distinct Indian films with unrelated themes and narratives.",
+      "reason": "These are distinct films with no thematic or narrative overlap.",
       "candidate_match": "Piku"
     },
     {
       "category": "bollywood_hits",
       "item": "Shaan",
-      "reason": "These are two distinct Indian films; one is a contemporary drama and the other is a classic action film.",
+      "reason": "These are two completely unrelated films from different eras with no shared acting concepts.",
       "candidate_match": "Masaan"
     },
     {
       "category": "bollywood_hits",
       "item": "Shaitaan",
-      "reason": "These are two distinct Indian films; while they sound somewhat similar, the concepts and genres are unrelated.",
+      "reason": "These are distinct films with unrelated plots and genres.",
       "candidate_match": "Shaan"
     },
     {
       "category": "kollywood_hits",
       "item": "Ayan",
-      "reason": "Two distinct Tamil films with completely different plots, genres, and characters.",
+      "reason": "Two distinct Tamil films with different plots, characters, and acting requirements.",
       "candidate_match": "Anniyan"
     },
     {
       "category": "kollywood_hits",
       "item": "Kabali",
-      "reason": "Both are iconic Rajinikanth gangster films directed by Pa. Ranjith, but represent unique acting prompts based on their specific character arcs.",
+      "reason": "Both are Rajinikanth gangster films directed by Pa. Ranjith, but represent distinct character archetypes and storylines.",
       "candidate_match": "Kaala"
     },
     {
       "category": "kollywood_hits",
       "item": "Kadhalan",
-      "reason": "Different films with distinct narratives; only share similar phonetics in the title.",
+      "reason": "Both titles relate to the theme of 'Love' (Kaadhal means love, Kadhalan means lover/boyfriend), but are distinct movie titles.",
       "candidate_match": "Kaadhal"
     },
     {
       "category": "kollywood_hits",
       "item": "Kaththi",
-      "reason": "Two distinct action films with very different central premises and acting motifs.",
+      "reason": "Distinct Tamil films with unrelated plot lines and character concepts.",
       "candidate_match": "Kaithi"
     },
     {
       "category": "kollywood_hits",
       "item": "Nayagan",
-      "reason": "Ayan is a heist/action film; Nayagan is a classic crime drama. No thematic overlap.",
+      "reason": "Completely unrelated films in terms of genre, plot, and acting style.",
       "candidate_match": "Ayan"
     },
     {
       "category": "kollywood_hits",
       "item": "Nayakan",
-      "reason": "Same reasoning as index 4; the spelling variation of 'Nayakan' does not change the distinct film identity.",
+      "reason": "Completely unrelated films in terms of genre, plot, and acting style.",
       "candidate_match": "Ayan"
     },
     {
       "category": "kollywood_hits",
       "item": "Panchathanthiram",
-      "reason": "Agni Natchathiram is an action-drama; Panchathanthiram is a comedy. Completely different acting prompts.",
+      "reason": "Two distinct films with unrelated themes; the titles share a rhythmic similarity but the concepts are unrelated.",
       "candidate_match": "Agni Natchathiram"
     },
     {
       "category": "kollywood_hits",
       "item": "Raayan",
-      "reason": "Phonetically similar titles, but the movies have unrelated plots and character profiles.",
+      "reason": "Two distinct films with unrelated plots, despite a slight phonetic similarity in titles.",
       "candidate_match": "Ayan"
     },
     {
       "category": "kollywood_hits",
       "item": "Thevar Magan",
-      "reason": "Both are significant Tamil films, but they belong to different genres and cultural settings.",
+      "reason": "Distinct films with completely different narratives and character archetypes.",
       "candidate_match": "Pithamagan"
     },
     {
       "category": "tollywood_heroes",
-      "item": "Srikanth",
-      "reason": "These are two distinct Indian film actors with different public personas and mannerisms, despite sharing a common name suffix.",
-      "candidate_match": "Rajinikanth"
-    },
-    {
-      "category": "tollywood_heroes",
-      "item": "Krishna",
-      "reason": "Balakrishna is a famous actor known for specific high-energy tropes, while Krishna is a mythological deity; they represent entirely different charades concepts.",
-      "candidate_match": "Balakrishna"
-    },
-    {
-      "category": "tollywood_heroes",
       "item": "Ramakrishna",
-      "reason": "Balakrishna is a modern-day actor, whereas Ramakrishna refers to a 19th-century spiritual leader; the acting prompts for these would be completely different.",
+      "reason": "These are two distinct historical/religious figures with unique acting personas and identifiers, unrelated in terms of charades movement.",
       "candidate_match": "Balakrishna"
+    },
+    {
+      "category": "tollywood_heroes",
+      "item": "Srikanth",
+      "reason": "These are two distinct Indian actors with unique filmographies and acting styles, unrelated to each other in a charades context.",
+      "candidate_match": "Rajinikanth"
     },
     {
       "category": "hindi_punches",
       "item": "Action stance",
-      "reason": "Acting style refers to a performance technique, while action stance refers to a specific physical posture.",
+      "reason": "An acting style refers to a manner of performance, whereas an action stance is a physical posture; they require different physical representations.",
       "candidate_match": "Acting style"
     },
     {
       "category": "hindi_punches",
       "item": "Dhaka dhak",
-      "reason": "These are distinct pop culture references ('Dhaakad' song vs 'Dhak Dhak' song).",
+      "reason": "These are two distinct cultural/filmi phrases ('Dhaakad hai' from Dangal vs 'Dhak Dhak' song), which are unique recognizable prompts.",
       "candidate_match": "Dhaakad hai"
     },
     {
       "category": "hindi_punches",
       "item": "I love you 3000",
-      "reason": "While both express love, 'I love you 3000' is a specific, distinct pop culture reference distinct from a general romantic statement.",
+      "reason": "Both express love, but 'I love you' is generic, while 'I love you 3000' is a specific pop-culture reference requiring a distinct hand gesture.",
       "candidate_match": "I love you"
     },
     {
       "category": "hindi_punches",
       "item": "Kitne aadmi the",
-      "reason": "Unrelated movie dialogues from completely different contexts.",
+      "reason": "These are two completely unrelated iconic movie dialogues from different films.",
       "candidate_match": "I am the king"
     },
     {
       "category": "hindi_punches",
       "item": "Lights",
-      "reason": "Completely different actions (conflict vs illumination).",
+      "reason": "A physical fight and the noun 'lights' have no overlapping conceptual or physical acting elements.",
       "candidate_match": "Fight"
     },
     {
       "category": "hindi_punches",
       "item": "Thalaivar entry",
-      "reason": "Both are Rajinikanth-related, but 'style' implies a mannerism while 'entry' implies a specific scene of walking onto screen.",
+      "reason": "Both refer to Rajinikanth's screen persona, but 'style' implies a general mannerism while 'entry' is a specific, dramatic scene type.",
       "candidate_match": "Thalaiva style"
     },
     {
       "category": "hindi_punches",
       "item": "Yeh haath mujhe de",
-      "reason": "Completely unrelated dialogue snippets from different films.",
+      "reason": "These are two distinct, unrelated iconic Bollywood dialogue prompts.",
       "candidate_match": "Tujhe dekha toh ye"
     },
     {
       "category": "animals_wild",
       "item": "Seahorse",
-      "reason": "While both share the name 'horse', they represent vastly different physical movements and scales (a terrestrial mammal versus a small, vertical aquatic creature), leading to distinct charade acting techniques.",
+      "reason": "While both share a name, a horse is a terrestrial mammal and a seahorse is a marine fish; they have entirely different physical forms and movement characteristics for acting.",
       "candidate_match": "Horse"
     },
     {
       "category": "pro_sports",
       "item": "Boxing",
-      "reason": "These are two entirely distinct sports involving different equipment and physical motions.",
+      "reason": "Bowling involves rolling a heavy ball down a lane; boxing involves punching. Distinct physical motions.",
       "candidate_match": "Bowling"
     },
     {
       "category": "pro_sports",
       "item": "Coach",
-      "reason": "These are distinct actions/roles with no conceptual overlap.",
+      "reason": "Catch involves throwing/receiving an object; coach involves gesturing and directing. Distinct actions.",
       "candidate_match": "Catch"
     },
     {
       "category": "pro_sports",
       "item": "Kickboxing",
-      "reason": "Both are combat sports, but the physical acting prompts differ significantly due to the inclusion of leg strikes in one.",
+      "reason": "Both are combat sports, but boxing is limited to hand strikes, while kickboxing involves leg strikes.",
       "candidate_match": "Boxing"
     },
     {
       "category": "pro_sports",
       "item": "Racket",
-      "reason": "Cricket is a sport, while a racket is a piece of sports equipment; the actions are fundamentally different.",
+      "reason": "Cricket is a field sport with a bat/ball; racket refers to the tool used in tennis/squash. Conceptually unrelated as charades prompts.",
       "candidate_match": "Cricket"
     },
     {
       "category": "pro_sports",
       "item": "Rowing",
-      "reason": "Bowling involves rolling a ball down a lane; rowing involves pulling oars in water.",
+      "reason": "Bowling involves rolling a ball; rowing involves pulling oars. Completely different mechanics.",
       "candidate_match": "Bowling"
     },
     {
       "category": "pro_sports",
       "item": "Skiing",
-      "reason": "Sailing involves water and wind equipment; skiing involves snow and slopes.",
+      "reason": "Sailing involves handling ropes and a boat; skiing involves moving on snow-covered slopes. Different environments and tools.",
       "candidate_match": "Sailing"
     },
     {
       "category": "pro_sports",
       "item": "Skydiving",
-      "reason": "Both involve a 'diving' motion, but one is a water sport and the other is an airborne sport with a parachute.",
+      "reason": "Both involve a 'diving' motion, but one is into water (swimming) and one is from an aircraft (falling).",
       "candidate_match": "Diving"
     },
     {
       "category": "pro_sports",
       "item": "Snowboarding",
-      "reason": "Both are board-based sports with similar body stance and balance, but they occur on distinct surfaces (concrete vs snow).",
+      "reason": "Both are board-based sports with similar stance, but use different equipment and surfaces (wheels on concrete vs. board on snow).",
       "candidate_match": "Skateboarding"
     },
     {
       "category": "pro_sports",
       "item": "Softball",
-      "reason": "These are two distinct ball games with different rules and physical acting mechanics.",
+      "reason": "Different sports with distinct motions: football involves running/kicking/tackling; softball involves hitting/pitching.",
       "candidate_match": "Football"
     },
     {
       "category": "pro_sports",
       "item": "Squash",
-      "reason": "Smash is a broad action verb, whereas Squash is a specific racket sport.",
+      "reason": "Smash is a generic action (breaking something), while Squash is a specific racket sport.",
       "candidate_match": "Smash"
     },
     {
       "category": "global_cuisines",
       "item": "Bao",
-      "reason": "Bacon is a breakfast meat; Bao is a steamed bun. Entirely different culinary concepts.",
+      "reason": "Bacon is a meat product; Bao is a steamed bun. Different physical acting prompts.",
       "candidate_match": "Bacon"
     },
     {
       "category": "global_cuisines",
       "item": "Caviar",
-      "reason": "Avial is a South Indian vegetable stew; Caviar is fish roe.",
+      "reason": "Avial is a mixed vegetable dish; Caviar is fish roe. Unrelated culinary concepts.",
       "candidate_match": "Avial"
     },
     {
@@ -475,19 +469,19 @@
     {
       "category": "global_cuisines",
       "item": "Cupcake",
-      "reason": "Both are baked desserts, but a standard cake and a small cupcake imply different physical acting gestures.",
+      "reason": "Both are baked goods, but acting out a large cake versus a small handheld cupcake provides distinct movements.",
       "candidate_match": "Cake"
     },
     {
       "category": "global_cuisines",
       "item": "Kimchi",
-      "reason": "Khichdi is a rice and lentil porridge; Kimchi is fermented cabbage.",
+      "reason": "Khichdi is a rice/lentil porridge; Kimchi is fermented cabbage.",
       "candidate_match": "Khichdi"
     },
     {
       "category": "global_cuisines",
       "item": "Pancake",
-      "reason": "Both are cake-based, but pancakes involve flipping on a griddle while cakes involve baking/slicing.",
+      "reason": "Both are flour-based desserts, but the preparation and eating style for a standard cake versus a thin pancake are distinct.",
       "candidate_match": "Cake"
     },
     {
@@ -499,43 +493,43 @@
     {
       "category": "global_cuisines",
       "item": "Popcorn",
-      "reason": "Corn on the cob is a vegetable; popcorn involves the popping action and eating a snack.",
+      "reason": "Popcorn is a processed derivative of corn; the acting prompt for harvesting/eating corn on the cob vs eating popcorn is different.",
       "candidate_match": "Corn"
     },
     {
       "category": "global_cuisines",
       "item": "Tea",
-      "reason": "Steak is a cut of meat; Tea is a liquid beverage.",
+      "reason": "Steak is a solid meat; Tea is a liquid beverage.",
       "candidate_match": "Steak"
     },
     {
       "category": "mythology_epic",
       "item": "Ambika",
-      "reason": "These are distinct mythological figures with different identities and stories.",
+      "reason": "Two distinct mythological characters from the Mahabharata.",
       "candidate_match": "Amba"
     },
     {
       "category": "mythology_epic",
       "item": "Asura",
-      "reason": "Apsara (celestial nymph) and Asura (demon) are opposites in nature and mythology.",
+      "reason": "Apsaras are celestial nymphs; Asuras are demonic beings.",
       "candidate_match": "Apsara"
     },
     {
       "category": "mythology_epic",
       "item": "Bhishma",
-      "reason": "Two entirely separate characters from the Mahabharata.",
+      "reason": "Bhima is a Pandava prince; Bhishma is a patriarch of the Kuru clan.",
       "candidate_match": "Bhima"
     },
     {
       "category": "mythology_epic",
       "item": "Brahma",
-      "reason": "Bhima is a Pandava prince; Brahma is the Creator deity.",
+      "reason": "Bhima is a warrior; Brahma is a creator deity.",
       "candidate_match": "Bhima"
     },
     {
       "category": "mythology_epic",
       "item": "Gandharva",
-      "reason": "Gandhari is a human queen; Gandharvas are celestial beings.",
+      "reason": "Gandhari is a human queen; Gandharva is a class of celestial beings.",
       "candidate_match": "Gandhari"
     },
     {
@@ -547,7 +541,7 @@
     {
       "category": "mythology_epic",
       "item": "Karna",
-      "reason": "Two distinct heroic figures/rivals in the Mahabharata.",
+      "reason": "Two distinct rival warriors from the Mahabharata.",
       "candidate_match": "Arjuna"
     },
     {
@@ -559,965 +553,503 @@
     {
       "category": "mythology_epic",
       "item": "Lakshmi",
-      "reason": "Lakshmana is a human prince; Lakshmi is a supreme goddess.",
+      "reason": "Lakshmana is a human prince; Lakshmi is a goddess.",
       "candidate_match": "Lakshmana"
     },
     {
       "category": "mythology_epic",
       "item": "Radha",
-      "reason": "Brahma is a creator deity; Radha is a divine consort.",
+      "reason": "Brahma is a male creator deity; Radha is a female devotee/goddess.",
       "candidate_match": "Brahma"
     },
     {
       "category": "mythology_epic",
       "item": "Rama",
-      "reason": "Amba is a specific character from the Mahabharata; Rama is the avatar of Vishnu.",
+      "reason": "Amba is a female character; Rama is a male avatar of Vishnu.",
       "candidate_match": "Amba"
     },
     {
       "category": "mythology_epic",
       "item": "Sahadeva",
-      "reason": "Kamadeva is the god of love; Sahadeva is one of the Pandava brothers.",
+      "reason": "Kamadeva is the god of love; Sahadeva is a Pandava brother.",
       "candidate_match": "Kamadeva"
     },
     {
       "category": "mythology_epic",
       "item": "Shani",
-      "reason": "Shakuni is a villainous character; Shani is a celestial deity/planet.",
+      "reason": "Shakuni is a villainous character; Shani is a celestial deity representing Saturn.",
       "candidate_match": "Shakuni"
     },
     {
       "category": "mythology_epic",
       "item": "Shanidev",
-      "reason": "Sahadeva is a Pandava brother; Shanidev is the deity of Saturn.",
+      "reason": "Sahadeva is a Pandava prince; Shanidev is the deity of Saturn.",
       "candidate_match": "Sahadeva"
     },
     {
       "category": "mythology_epic",
       "item": "Surya",
-      "reason": "Asura (demon) and Surya (sun god) are distinct entities.",
+      "reason": "Asura is a class of beings; Surya is the sun god.",
       "candidate_match": "Asura"
     },
     {
       "category": "mythology_epic",
       "item": "Vali",
-      "reason": "Kali is a goddess/demoness; Vali is a monkey king.",
+      "reason": "Kali is a goddess; Vali is a Vanara king.",
       "candidate_match": "Kali"
     },
     {
       "category": "mythology_epic",
       "item": "Valmiki",
-      "reason": "Vali is a monkey king; Valmiki is the author of the Ramayana.",
+      "reason": "Vali is a mythological king; Valmiki is the author of the Ramayana.",
       "candidate_match": "Vali"
     },
     {
       "category": "mythology_epic",
       "item": "Varaha",
-      "reason": "Radha is a divine consort; Varaha is the boar avatar of Vishnu.",
+      "reason": "Radha is a goddess; Varaha is the boar avatar of Vishnu.",
       "candidate_match": "Radha"
     },
     {
       "category": "mythology_epic",
       "item": "Varuna",
-      "reason": "Arjuna is a human warrior; Varuna is a cosmic deity of water/oceans.",
+      "reason": "Arjuna is a human warrior; Varuna is a god of water/oceans.",
       "candidate_match": "Arjuna"
     },
     {
       "category": "mythology_epic",
       "item": "Yaksha",
-      "reason": "Vyasa is a sage; Yaksha is a class of nature spirit.",
+      "reason": "Vyasa is a sage; Yaksha is a class of nature spirits.",
       "candidate_match": "Vyasa"
     },
     {
       "category": "mythology_epic",
       "item": "Yama",
-      "reason": "Amba is a female character; Yama is the god of death.",
+      "reason": "Amba is a human princess; Yama is the god of death.",
       "candidate_match": "Amba"
     },
     {
       "category": "kollywood_heroes",
       "item": "Jayasurya",
-      "reason": "Two distinct South Indian actors with different public personas.",
+      "reason": "These are two distinct South Indian film actors with different careers and physical personas.",
       "candidate_match": "Jayaram"
     },
     {
       "category": "kollywood_heroes",
       "item": "Manivannan",
-      "reason": "Two distinct South Indian actors with different public personas.",
+      "reason": "These are two distinct, well-known Tamil film actors with completely different acting styles and filmographies.",
       "candidate_match": "Manikandan"
     },
     {
       "category": "kollywood_heroes",
       "item": "Sivakumar",
-      "reason": "Two distinct South Indian actors from different generations/styles.",
+      "reason": "Sasikumar and Sivakumar are two different actors from different generations of Tamil cinema.",
       "candidate_match": "Sasikumar"
     },
     {
       "category": "kollywood_heroes",
       "item": "Suriya Sivakumar",
-      "reason": "Sasikumar (director/actor) and Suriya Sivakumar are distinct individuals.",
+      "reason": "Sasikumar (director/actor) and Suriya Sivakumar (superstar actor) are distinct individuals with different acting prompts.",
       "candidate_match": "Sasikumar"
     },
     {
       "category": "kollywood_heroes",
       "item": "Vikranth",
-      "reason": "Vijayakanth and Vikranth are two distinct actors with different acting styles.",
+      "reason": "Vijayakanth and Vikranth are two different actors; the similarity in name does not constitute a shared charades concept.",
       "candidate_match": "Vijayakanth"
-    },
-    {
-      "category": "kollywood_heroes",
-      "item": "Vishal",
-      "reason": "Two distinct South Indian actors.",
-      "candidate_match": "Vimal"
     },
     {
       "category": "funny_situations",
       "item": "Awkward wave back",
-      "reason": "Initiating a wave vs. responding to one are distinct social interactions.",
+      "reason": "Both involve the same social interaction, but the 'wave back' implies a specific reactionary context compared to the general awkwardness of initiating or responding to a wave.",
       "candidate_match": "Awkward wave"
     },
     {
       "category": "funny_situations",
       "item": "Getting haircut gone wrong",
-      "reason": "A standard haircut is a neutral experience, while a 'gone wrong' scenario requires expressive frustration/shock.",
+      "reason": "One is a standard grooming activity, the other introduces an emotional and physical shift toward frustration or disaster.",
       "candidate_match": "Getting haircut"
     },
     {
       "category": "funny_situations",
       "item": "Opening champagne bottle wrong",
-      "reason": "Standard vs. comedic/failed performance require different emotional portrayals.",
+      "reason": "The mechanic of opening the bottle is similar, but the 'wrong' variant requires a distinct sequence of failure or mess-making.",
       "candidate_match": "Opening a champagne bottle"
     },
     {
       "category": "funny_situations",
       "item": "Painting a wall",
-      "reason": "Completely unrelated activities.",
+      "reason": "These are completely different actions with no shared theme beyond a slight phonetic rhyme.",
       "candidate_match": "Catching a ball"
     },
     {
       "category": "funny_situations",
       "item": "Petting a dog",
-      "reason": "Completely unrelated activities.",
+      "reason": "These are unrelated physical actions.",
       "candidate_match": "Getting a wedgie"
     },
     {
       "category": "funny_situations",
       "item": "Putting on a tie",
-      "reason": "Completely unrelated activities.",
+      "reason": "These are unrelated physical actions.",
       "candidate_match": "Cutting own hair"
     },
     {
       "category": "funny_situations",
       "item": "Spilling coffee on shirt",
-      "reason": "Spilling coffee is a general action; spilling on a shirt adds a specific, more intense reaction element.",
+      "reason": "Spilling coffee is a general action; adding 'on shirt' provides a specific focus and a reaction to the garment, making the acting sequence different.",
       "candidate_match": "Spilling coffee"
     },
     {
       "category": "funny_situations",
       "item": "Surprise party fail",
-      "reason": "A general surprise party is a happy scene; a 'fail' version changes the tone entirely.",
+      "reason": "A surprise party is the setup, whereas a surprise party fail involves a specific comedic climax or narrative subversion.",
       "candidate_match": "Surprise party"
     },
     {
       "category": "funny_situations",
       "item": "Talking to self",
-      "reason": "Being caught changes the context from internal monologue to social embarrassment.",
+      "reason": "Talking to self is an internal action, while being 'caught' involves a secondary, external social reaction.",
       "candidate_match": "Caught talking to self"
     },
     {
       "category": "funny_situations",
       "item": "Waking up late for work",
-      "reason": "Waking up late is a physical state; late for work adds a specific sense of urgency/panic.",
+      "reason": "General waking up late is a broad concept; waking up late for work adds a sense of urgency and panic that distinguishes the acting style.",
       "candidate_match": "Waking up late"
     },
     {
       "category": "tamil_punch",
       "item": "Appo",
-      "reason": "Appa (Father) and Appo (Then) are distinct linguistic concepts.",
+      "reason": "Appa (father) and Appo (then) are distinct Tamil words with different meanings.",
       "candidate_match": "Appa"
     },
     {
       "category": "tamil_punch",
       "item": "Edhukku",
-      "reason": "Edhu (What/Which) and Edhukku (Why) represent different questions.",
+      "reason": "Edhu means 'which' and Edhukku means 'why'; related to interrogatives but distinct concepts.",
       "candidate_match": "Edhu"
     },
     {
       "category": "tamil_punch",
-      "item": "Enna solra",
-      "reason": "One is an expression of shock/incredulity, the other a general question.",
-      "candidate_match": "Enna Da Solra"
-    },
-    {
-      "category": "tamil_punch",
       "item": "Ennatha solla",
-      "reason": "Asking 'What are you saying' vs 'What is there to say' are different conversational beats.",
+      "reason": "Both express disbelief, but 'Enna da solra' is a specific question while 'Ennatha solla' is an expression of exasperation.",
       "candidate_match": "Enna Da Solra"
     },
     {
       "category": "tamil_punch",
       "item": "Eppo",
-      "reason": "Appo (Then) and Eppo (When) are different temporal markers.",
+      "reason": "Appo (then) and Eppo (when) have different temporal meanings.",
       "candidate_match": "Appo"
     },
     {
       "category": "tamil_punch",
       "item": "Ippo",
-      "reason": "Appo (Then) and Ippo (Now) are opposite time markers.",
+      "reason": "Appo (then) and Ippo (now) are antonyms.",
       "candidate_match": "Appo"
     },
     {
       "category": "tamil_punch",
       "item": "Kedi",
-      "reason": "Epdi (How) and Kedi (Villain/Rascal) are completely unrelated concepts.",
+      "reason": "Epdi (how) and Kedi (villain/rascal) are completely unrelated.",
       "candidate_match": "Epdi"
     },
     {
       "category": "tamil_punch",
       "item": "Nanba",
-      "reason": "Namban (Believer) vs Nanba (Friend).",
+      "reason": "Namban refers to a believer/trustworthy person, while Nanba is a friend; distinct concepts.",
       "candidate_match": "Namban"
     },
     {
       "category": "tamil_punch",
       "item": "Nanbenda",
-      "reason": "Nanba (Friend) vs Nanbenda (Friendship).",
+      "reason": "Nanba is 'friend', Nanbenda is 'we are friends'; same root but different intensity/usage.",
       "candidate_match": "Nanba"
     },
     {
       "category": "tamil_punch",
       "item": "Poi",
-      "reason": "Po (Go) and Poi (Lie/Going) have different primary meanings.",
+      "reason": "Po (go) vs Poi (lie/fake); distinct actions.",
       "candidate_match": "Po"
     },
     {
       "category": "tamil_punch",
       "item": "Poidu",
-      "reason": "Poi (Lie) and Poidu (Go away/Finish it).",
+      "reason": "Poi (lie) vs Poidu (go away); distinct actions.",
       "candidate_match": "Poi"
     },
     {
       "category": "tamil_punch",
-      "item": "Semme",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Semma"
-    },
-    {
-      "category": "tamil_punch",
-      "item": "Seri",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Sari"
-    },
-    {
-      "category": "tamil_punch",
       "item": "Summa",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Semma means 'awesome', Summa means 'just/quiet'; unrelated.",
       "candidate_match": "Semma"
-    },
-    {
-      "category": "tamil_punch",
-      "item": "Summa adhirudhu illa",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Summa adhirudhu"
     },
     {
       "category": "tamil_punch",
       "item": "Suriya",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Sura is a film/shark, Suriya is an actor; unrelated proper nouns.",
       "candidate_match": "Sura"
     },
     {
       "category": "tamil_punch",
       "item": "Thalaivar Mass",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Enna thalaiva"
-    },
-    {
-      "category": "tamil_punch",
-      "item": "Vaa Talaiva",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Both relate to fan culture/hero worship, but are distinct acting prompts.",
       "candidate_match": "Enna thalaiva"
     },
     {
       "category": "tamil_punch",
       "item": "Vaazhga",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Aaha (exclamation of wonder) vs Vaazhga (blessing/wish); different expressions.",
       "candidate_match": "Aaha"
     },
     {
       "category": "tamil_punch",
-      "item": "Vandhutan",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Vandhutaanga"
-    },
-    {
-      "category": "tamil_punch",
-      "item": "Vandhutten",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Vandhutaanga"
-    },
-    {
-      "category": "tamil_punch",
-      "item": "Vanthuten",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
-      "candidate_match": "Vandhutan"
-    },
-    {
-      "category": "tamil_punch",
       "item": "Vettai",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Vetri (victory) and Vettai (hunt) are distinct actions.",
       "candidate_match": "Vetri"
     },
     {
       "category": "world_traveler",
       "item": "India Gate",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.15231397s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.",
       "candidate_match": "Gateway of India"
     },
     {
       "category": "world_traveler",
       "item": "Leaning Tower of Pisa",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.15231397s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.",
       "candidate_match": "Leaning Tower"
     },
     {
       "category": "world_traveler",
       "item": "Parthenon",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 18.15231397s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.",
       "candidate_match": "Pantheon"
     },
     {
       "category": "deep_emotions",
       "item": "Content",
-      "reason": "Confident represents self-assurance, while Content represents satisfaction; they are distinct emotional states with different facial expressions and body language.",
+      "reason": "Confident represents self-assurance and posture, while Content represents satisfaction and peace; these evoke different emotional expressions.",
       "candidate_match": "Confident"
     },
     {
       "category": "deep_emotions",
       "item": "Furious",
-      "reason": "Curious involves inquiry and leaning in, while Furious involves anger and aggression; these are opposing emotional states.",
+      "reason": "Curious involves searching and intrigue, while Furious involves outward aggression and anger; they are distinct physical performances.",
       "candidate_match": "Curious"
     },
     {
       "category": "deep_emotions",
       "item": "Pessimistic",
-      "reason": "These represent opposite viewpoints/attitudes, making the acting approach for each distinct.",
+      "reason": "They are opposites in mindset, but require distinct physical acting cues (upbeat/positive vs. gloomy/negative).",
       "candidate_match": "Optimistic"
     },
     {
       "category": "deep_emotions",
       "item": "Resentful",
-      "reason": "Both are complex negative social emotions, but regret is self-focused remorse, whereas resentment is directed externally at others.",
+      "reason": "Both are negative emotional states involving reflection, but Regretful focuses on personal remorse, while Resentful focuses on bitterness toward others.",
       "candidate_match": "Regretful"
     },
     {
       "category": "deep_emotions",
       "item": "Romantic",
-      "reason": "Frantic involves chaotic high energy, while Romantic involves affection and tenderness; they are fundamentally different acting prompts.",
+      "reason": "Frantic involves chaotic, high-energy movement, whereas Romantic involves tender, affectionate gestures.",
       "candidate_match": "Frantic"
     },
     {
       "category": "professional_chaos",
-      "item": "Scientist",
-      "reason": "While both involve professional roles, the physical gestures (drilling/teeth vs. mixing chemicals/microscope) are distinct.",
-      "candidate_match": "Dentist"
+      "item": "Police Officer",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 12.046390123s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12s'}]}}); retained for review.",
+      "candidate_match": "Office Peon"
     },
     {
       "category": "professional_chaos",
-      "item": "Office Peon",
-      "reason": "These are distinct occupations with entirely different acting requirements, despite the phonetic similarity of the words.",
-      "candidate_match": "Police Officer"
+      "item": "Scientist",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 12.046390123s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12s'}]}}); retained for review.",
+      "candidate_match": "Dentist"
     },
     {
       "category": "telugu_punches",
-      "item": "Cinema chupista",
-      "reason": "'Cinema chustara' (watching a movie) and 'Cinema chupista' (showing/projecting a movie) share the same subject (cinema) but involve different physical actions and perspectives for the actor.",
-      "candidate_match": "Cinema chustara"
+      "item": "Cinema chustara",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.953660599s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
+      "candidate_match": "Cinema chupista"
     },
     {
       "category": "daily_actions",
       "item": "Combing hair",
-      "reason": "These are distinct physical actions that involve different body movements and props, despite a slight phonetic similarity.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.786013942s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
       "candidate_match": "Climbing stairs"
     },
     {
       "category": "daily_actions",
       "item": "Putting on hat",
-      "reason": "Petting a cat involves gentle stroking gestures, while putting on a hat involves placing an object on the head; they are distinct physical experiences.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.786013942s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
       "candidate_match": "Petting cat"
     },
     {
       "category": "daily_actions",
       "item": "Washing hands",
-      "reason": "Both involve the hands, but 'shaking hands' is a social gesture with another person, while 'washing hands' is a solitary hygiene activity.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.786013942s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
       "candidate_match": "Shaking hands"
     },
     {
       "category": "tollywood_movies",
       "item": "Goodachari",
-      "reason": "'Godavari' refers to a river or films of that name, while 'Goodachari' refers to a spy/thriller film; these are distinct entities with no shared acting prompt.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.667981474s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
       "candidate_match": "Godavari"
     },
     {
       "category": "tollywood_movies",
       "item": "Rangasthalam",
-      "reason": "These are titles of two distinct Indian films with different plot themes; they do not represent the same charades concept.",
+      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 11.667981474s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}); retained for review.",
       "candidate_match": "Prasthanam"
+    },
+    {
+      "category": "adventure_professions",
+      "item": "Deep sea treasure hunter",
+      "reason": "While both involve searching for treasure, 'Deep sea' introduces specific underwater gear, buoyancy, and pressure elements not present in a general treasure hunt.",
+      "candidate_match": "Treasure hunter"
+    },
+    {
+      "category": "adventure_professions",
+      "item": "Bounty hunter pilot",
+      "reason": "A general 'Bounty hunter' focuses on tracking and apprehension, whereas 'Bounty hunter pilot' shifts the performance focus to flying a spacecraft or vehicle.",
+      "candidate_match": "Bounty hunter"
     },
     {
       "category": "nature_wonders",
       "item": "Arctic",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5.006640529s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}); retained for review.",
+      "reason": "Both are icy, polar environments, but acting out the North Pole (Arctic) vs. the South Pole (Antarctic) involves different environmental cues (e.g., polar bears vs. penguins).",
       "candidate_match": "Antarctic"
     },
     {
       "category": "nature_wonders",
       "item": "Snowstorm",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5.006640529s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}); retained for review.",
+      "reason": "Both involve the same physical acting mechanics of shielding oneself from a storm, but they are conceptually distinct due to the different visual representations of sand versus snow.",
       "candidate_match": "Sandstorm"
     },
     {
       "category": "nature_wonders",
       "item": "Spaceship",
-      "reason": "Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5.006640529s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}); retained for review.",
+      "reason": "A space suit involves acting out putting on gear/floating in a suit, whereas a spaceship involves acting out piloting a craft or sitting in a cockpit.",
       "candidate_match": "Space Suit"
     }
   ],
   "prompt_changes": [
     {
-      "action": "REMOVED_NEAR_DUP",
-      "original_text": "Tera kya hoga kaliya",
-      "final_text": "Ab tera kya hoga Kalia",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Near-duplicate within category (fuzzy=90.5).",
+      "action": "REMOVED_EXACT_DUP",
+      "original_text": "Kantara",
+      "final_text": "Kantara",
+      "original_category": "indian_cinema",
+      "destination_category": "indian_cinema",
+      "reason": "Exact or spelling/plural variant duplicate within category.",
+      "classification": "DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "REMOVED_SEMANTIC_DUP",
+      "original_text": "Enna solra",
+      "final_text": "Enna Da Solra",
+      "original_category": "tamil_punch",
+      "destination_category": "tamil_punch",
+      "reason": "Both are variations of the same colloquial Tamil phrase 'What are you saying?'.",
+      "classification": "DUPLICATE",
+      "confidence": 0.95
+    },
+    {
+      "action": "REMOVED_SEMANTIC_DUP",
+      "original_text": "Semme",
+      "final_text": "Semma",
+      "original_category": "tamil_punch",
+      "destination_category": "tamil_punch",
+      "reason": "Regional dialect variations of the same word meaning 'awesome/great'.",
+      "classification": "DUPLICATE",
+      "confidence": 0.95
+    },
+    {
+      "action": "REMOVED_SEMANTIC_DUP",
+      "original_text": "Seri",
+      "final_text": "Sari",
+      "original_category": "tamil_punch",
+      "destination_category": "tamil_punch",
+      "reason": "Spelling variations of 'okay/alright'.",
+      "classification": "DUPLICATE",
+      "confidence": 0.95
+    },
+    {
+      "action": "REMOVED_SEMANTIC_DUP",
+      "original_text": "Summa adhirudhu illa",
+      "final_text": "Summa adhirudhu",
+      "original_category": "tamil_punch",
+      "destination_category": "tamil_punch",
+      "reason": "Variations of the same catchphrase; the added 'illa' is a minor stylistic suffix.",
       "classification": "DUPLICATE",
       "confidence": 0.9
     },
     {
       "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Babumoshai zindagi badi honi chahiye",
-      "final_text": "Babumoshai zindagi badi honi",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both refer to the exact same iconic movie dialogue; the first is just an incomplete snippet.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Basanti in kutton ke samne",
-      "final_text": "Basanti in kutton ke",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both represent the same iconic line from Sholay; the prompt refers to the same scene/acting sequence.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Beta tumse na ho payega",
-      "final_text": "Beta tumse na ho",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both are the same famous dialogue; the first is an incomplete version of the second.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enna kodumai sar idhu",
-      "final_text": "Enna kodumai",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "The second is simply the complete version of the first, referring to the same catchphrase.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enna kodumai sir idhu",
-      "final_text": "Enna kodumai",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both are minor variations/typos of the same dialogue, resulting in the same acting prompt.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Hasta la vista baby",
-      "final_text": "Hasta la vista",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "The 'baby' suffix is part of the same iconic movie quote.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Jaa simran jee le",
-      "final_text": "Jaa Simran Jaa",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both represent the same iconic DDLJ scene.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Main jahaan khada hota",
-      "final_text": "Hum jahan khade hote",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both refer to the same Amitabh Bachchan monologue, despite slight paraphrasing.",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Teja main hoon mark",
-      "final_text": "Teja main hoon",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "The second is just the complete phrase of the first.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Teja main hoon mark idhar",
-      "final_text": "Teja main hoon mark",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both refer to the exact same Andaz Apna Apna line; 'idhar' is a trailing filler word.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Thappad se darr nahi lagta",
-      "final_text": "Thappad se darr nahi",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both refer to the same iconic dialogue from Dabangg.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Tumse na ho payega",
-      "final_text": "Beta tumse na ho payega",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both are the same dialogue; the prefix 'Beta' is optional and carries the same acting intent.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Zindagi badi honi chahiye",
-      "final_text": "Babumoshai zindagi badi honi chahiye",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "The first is just the second with the speaker's name ('Babumoshai') attached; the acting prompt is identical.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Zindagi jhandwa phir bhi",
-      "final_text": "Zindagi jhandwa",
-      "original_category": "hindi_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Both are the same dialogue; the second is just a slightly longer version of the same phrase.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Chappathi",
-      "final_text": "Chapati",
-      "original_category": "global_cuisines",
-      "destination_category": "global_cuisines",
-      "reason": "These are simply alternative spellings of the exact same Indian flatbread.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Hamburger",
-      "final_text": "Burger",
-      "original_category": "global_cuisines",
-      "destination_category": "global_cuisines",
-      "reason": "Burger and Hamburger are synonymous and result in the exact same acting motion.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Sheshnag",
-      "final_text": "Shesha Naga",
-      "original_category": "mythology_epic",
-      "destination_category": "mythology_epic",
-      "reason": "These are just two different ways to spell/name the same mythological serpent.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_NEAR_DUP",
-      "original_text": "Vijayakumar",
-      "final_text": "Vijay Kumar",
-      "original_category": "kollywood_heroes",
-      "destination_category": "kollywood_heroes",
-      "reason": "Near-duplicate within category (fuzzy=90.9).",
-      "classification": "DUPLICATE",
-      "confidence": 0.91
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Nakul",
-      "final_text": "Nakkhul",
-      "original_category": "kollywood_heroes",
-      "destination_category": "kollywood_heroes",
-      "reason": "Alternative spellings of the same actor's name (Tamil actor Nakkhul/Nakul).",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Nasser",
-      "final_text": "Nassar",
-      "original_category": "kollywood_heroes",
-      "destination_category": "kollywood_heroes",
-      "reason": "Common alternate transliterations of the same actor's name (Nassar).",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Vimal",
-      "final_text": "Vemal",
-      "original_category": "kollywood_heroes",
-      "destination_category": "kollywood_heroes",
-      "reason": "Common alternate transliterations of the same actor's name (Vimal).",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_NEAR_DUP",
-      "original_text": "Trying to take a selfie",
-      "final_text": "Trying to take selfie",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "Near-duplicate within category (fuzzy=95.5).",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Burning toast",
-      "final_text": "Burning the toast",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Forgetting someone's name",
-      "final_text": "Forgetting a name",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Forgot your password",
-      "final_text": "Forgot password",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "High five fail",
-      "final_text": "Failing to high five",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Searching for lost keys",
-      "final_text": "Searching for keys",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The implication of searching for keys always involves them being lost.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Searching keys",
-      "final_text": "Searching for keys",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "Syntactic variation of the same prompt.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Slipping on banana peel",
-      "final_text": "Slipping on banana",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The peel is implied in the physical action.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Trying to open a stuck jar",
-      "final_text": "Trying to open a jar",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The struggle is the primary component of both prompts.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Trying to open tight jar",
-      "final_text": "Trying to open a jar",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The physical exertion required is identical.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Trying to put on tight jeans",
-      "final_text": "Trying on tight jeans",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Trying to shave beard",
-      "final_text": "Shaving a beard",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The physical action of shaving involves the same movements regardless of intent.",
-      "classification": "DUPLICATE",
-      "confidence": 0.95
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Trying yoga pose",
-      "final_text": "Trying a new yoga pose",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "Syntactic variation of the same prompt.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Walking into glass door",
-      "final_text": "Walking into glass",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "The glass door is implied by the action of walking into glass.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Yoga fail",
-      "final_text": "Failing at yoga",
-      "original_category": "funny_situations",
-      "destination_category": "funny_situations",
-      "reason": "These are semantically identical actions.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Adhu illa",
-      "final_text": "Adhirudilla",
+      "original_text": "Vaa Talaiva",
+      "final_text": "Enna thalaiva",
       "original_category": "tamil_punch",
       "destination_category": "tamil_punch",
-      "reason": "These are phonetic variations/typos of the same Tamil phrase.",
+      "reason": "Both are variations of greeting a leader/hero figure.",
       "classification": "DUPLICATE",
-      "confidence": 0.9
+      "confidence": 0.85
     },
     {
       "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Ayyo",
-      "final_text": "Aiyayoo",
+      "original_text": "Vandhutan",
+      "final_text": "Vandhutaanga",
       "original_category": "tamil_punch",
       "destination_category": "tamil_punch",
-      "reason": "Variations in spelling the same exclamation of distress.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Baasha paatha",
-      "final_text": "Baasha Paartha Baasha",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both refer to the same iconic movie dialogue.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Chancey illa",
-      "final_text": "Chance-ae Illa",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "The same slang expression spelled differently.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enakku pidikkum",
-      "final_text": "Enakku pidichirukku",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both express 'I like it' in the same context.",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enna Kodumai Saravanan Idhu",
-      "final_text": "Enna koduma sir ithu",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both are references to the same popular meme dialogue.",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enna nadakkudhu inga",
-      "final_text": "Enna nadakkudhu",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Adding 'inga' (here) does not change the core acting prompt of asking what is happening.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Enna ya panra",
-      "final_text": "Enna panra",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Adding 'ya' is an informal filler, the acting prompt remains the same.",
+      "reason": "Plural vs singular of 'they/he has arrived', same acting prompt.",
       "classification": "DUPLICATE",
       "confidence": 0.95
     },
     {
       "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Gethu",
-      "final_text": "Geththu",
+      "original_text": "Vandhutten",
+      "final_text": "Vandhutaanga",
       "original_category": "tamil_punch",
       "destination_category": "tamil_punch",
-      "reason": "Spelling variations of the same slang word for swagger/coolness.",
+      "reason": "Same acting concept: 'I have arrived'.",
       "classification": "DUPLICATE",
-      "confidence": 1.0
+      "confidence": 0.95
     },
     {
       "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Machi",
-      "final_text": "Macha",
+      "original_text": "Vanthuten",
+      "final_text": "Vandhutan",
       "original_category": "tamil_punch",
       "destination_category": "tamil_punch",
-      "reason": "Regional gender variations for the same term of address (friend).",
+      "reason": "Minor spelling variations of the same word 'I have arrived'.",
       "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Naan oru thadava sonna",
-      "final_text": "Naan oru thadava",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both refer to the same famous Rajinikanth movie dialogue snippet.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Oru thadava sonna",
-      "final_text": "Naan oru thadava sonna",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both refer to the same dialogue line, just shortened.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Pakkalam",
-      "final_text": "Paathukalam",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both mean 'We shall see' or 'Let's see'.",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Sari vidu",
-      "final_text": "Sari Sari Viduda",
-      "original_category": "tamil_punch",
-      "destination_category": "tamil_punch",
-      "reason": "Both are variations of dismissing a situation/letting it go.",
-      "classification": "DUPLICATE",
-      "confidence": 0.9
-    },
-    {
-      "action": "REMOVED_NEAR_DUP",
-      "original_text": "Thaggedhe ledu",
-      "final_text": "Taggedhe le",
-      "original_category": "telugu_punches",
-      "destination_category": "telugu_punches",
-      "reason": "Near-duplicate within category (fuzzy=88.0).",
-      "classification": "DUPLICATE",
-      "confidence": 0.88
-    },
-    {
-      "action": "REMOVED_SEMANTIC_DUP",
-      "original_text": "Mowing the lawn",
-      "final_text": "Mowing lawn",
-      "original_category": "daily_actions",
-      "destination_category": "daily_actions",
-      "reason": "The inclusion of 'the' does not change the physical action of pushing a lawnmower; they are functionally identical.",
-      "classification": "DUPLICATE",
-      "confidence": 1.0
+      "confidence": 0.98
     },
     {
       "action": "MOVED",
       "original_text": "Andhadhun",
       "final_text": "Andhadhun",
+      "original_category": "indian_cinema",
+      "destination_category": "bollywood_hits",
+      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Article 15",
+      "final_text": "Article 15",
+      "original_category": "indian_cinema",
+      "destination_category": "bollywood_hits",
+      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Badhaai Ho",
+      "final_text": "Badhai Ho",
       "original_category": "indian_cinema",
       "destination_category": "bollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
@@ -1536,16 +1068,6 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Chak De India",
-      "final_text": "Chak De India",
-      "original_category": "indian_cinema",
-      "destination_category": "bollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
       "original_text": "Dil Chahta Hai",
       "final_text": "Dil Chahta Hai",
       "original_category": "indian_cinema",
@@ -1556,8 +1078,8 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Dil Se",
-      "final_text": "Dil Se",
+      "original_text": "Gangs of Wasseypur",
+      "final_text": "Gangs of Wasseypur",
       "original_category": "indian_cinema",
       "destination_category": "bollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
@@ -1566,8 +1088,18 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Gangs of Wasseypur",
-      "final_text": "Gangs of Wasseypur",
+      "original_text": "Gangubai Kathiawadi",
+      "final_text": "Gangubai Kathiawadi",
+      "original_category": "indian_cinema",
+      "destination_category": "bollywood_hits",
+      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Kai Po Che",
+      "final_text": "Kai Po Che",
       "original_category": "indian_cinema",
       "destination_category": "bollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
@@ -1606,28 +1138,8 @@
     },
     {
       "action": "MOVED",
-      "original_text": "PK",
-      "final_text": "PK",
-      "original_category": "indian_cinema",
-      "destination_category": "bollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Pushpa",
-      "final_text": "Pushpa",
-      "original_category": "indian_cinema",
-      "destination_category": "bollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Queen",
-      "final_text": "Queen",
+      "original_text": "Newton",
+      "final_text": "Newton",
       "original_category": "indian_cinema",
       "destination_category": "bollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
@@ -1638,16 +1150,6 @@
       "action": "MOVED",
       "original_text": "Rang De Basanti",
       "final_text": "Rang De Basanti",
-      "original_category": "indian_cinema",
-      "destination_category": "bollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Rockstar",
-      "final_text": "Rockstar",
       "original_category": "indian_cinema",
       "destination_category": "bollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
@@ -1676,16 +1178,6 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Taare Zameen Par",
-      "final_text": "Taare Zameen Par",
-      "original_category": "indian_cinema",
-      "destination_category": "bollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'bollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
       "original_text": "Zindagi Na Milegi Dobara",
       "final_text": "Zindagi Na Milegi Dobara",
       "original_category": "indian_cinema",
@@ -1706,18 +1198,8 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Bombay",
-      "final_text": "Bombay",
-      "original_category": "indian_cinema",
-      "destination_category": "kollywood_hits",
-      "reason": "Cross-category duplicate; primary category is 'kollywood_hits'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Kaithi",
-      "final_text": "Kaithi",
+      "original_text": "Kabali",
+      "final_text": "Kabali",
       "original_category": "indian_cinema",
       "destination_category": "kollywood_hits",
       "reason": "Cross-category duplicate; primary category is 'kollywood_hits'.",
@@ -1736,6 +1218,16 @@
     },
     {
       "action": "MOVED",
+      "original_text": "Thuppakki",
+      "final_text": "Thuppakki",
+      "original_category": "indian_cinema",
+      "destination_category": "kollywood_hits",
+      "reason": "Cross-category duplicate; primary category is 'kollywood_hits'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
       "original_text": "Vikram",
       "final_text": "Vikram",
       "original_category": "indian_cinema",
@@ -1746,51 +1238,11 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Krishna",
-      "final_text": "Krishna",
-      "original_category": "tollywood_heroes",
-      "destination_category": "mythology_epic",
-      "reason": "Cross-category duplicate; primary category is 'mythology_epic'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Prakash Raj",
-      "final_text": "Prakash Raj",
-      "original_category": "kollywood_heroes",
-      "destination_category": "tollywood_heroes",
-      "reason": "Cross-category duplicate; primary category is 'tollywood_heroes'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Sivaji Ganesan",
-      "final_text": "Sivaji Ganesan",
-      "original_category": "kollywood_heroes",
-      "destination_category": "tollywood_heroes",
-      "reason": "Cross-category duplicate; primary category is 'tollywood_heroes'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Evvadu kodithe dimma thirigi",
-      "final_text": "Evvadu kodithe dimma thirigi",
-      "original_category": "telugu_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Cross-category duplicate; primary category is 'hindi_punches'.",
-      "classification": "CROSS_CATEGORY_DUPLICATE",
-      "confidence": 1.0
-    },
-    {
-      "action": "MOVED",
-      "original_text": "Okkade okkadu",
-      "final_text": "Okkade okkadu",
-      "original_category": "telugu_punches",
-      "destination_category": "hindi_punches",
-      "reason": "Cross-category duplicate; primary category is 'hindi_punches'.",
+      "original_text": "Jersey",
+      "final_text": "Jersey",
+      "original_category": "indian_cinema",
+      "destination_category": "pro_sports",
+      "reason": "Cross-category duplicate; primary category is 'pro_sports'.",
       "classification": "CROSS_CATEGORY_DUPLICATE",
       "confidence": 1.0
     },
@@ -1806,18 +1258,38 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Lucifer",
-      "final_text": "Lucifer",
-      "original_category": "indian_cinema",
-      "destination_category": "mollywood_movies",
-      "reason": "Cross-category duplicate; primary category is 'mollywood_movies'.",
+      "original_text": "Pongal",
+      "final_text": "Pongal",
+      "original_category": "indian_festivals",
+      "destination_category": "global_cuisines",
+      "reason": "Cross-category duplicate; primary category is 'global_cuisines'.",
       "classification": "CROSS_CATEGORY_DUPLICATE",
       "confidence": 1.0
     },
     {
       "action": "MOVED",
-      "original_text": "Bangalore Days",
-      "final_text": "Bangalore Days",
+      "original_text": "Ratatouille",
+      "final_text": "Ratatouille",
+      "original_category": "cartoons_animation",
+      "destination_category": "global_cuisines",
+      "reason": "Cross-category duplicate; primary category is 'global_cuisines'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Pushpa The Rise",
+      "final_text": "Pushpa The Rise",
+      "original_category": "indian_cinema",
+      "destination_category": "tollywood_movies",
+      "reason": "Cross-category duplicate; primary category is 'tollywood_movies'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Lucifer",
+      "final_text": "Lucifer",
       "original_category": "indian_cinema",
       "destination_category": "mollywood_movies",
       "reason": "Cross-category duplicate; primary category is 'mollywood_movies'.",
@@ -1846,11 +1318,301 @@
     },
     {
       "action": "MOVED",
-      "original_text": "Pilot",
-      "final_text": "Pilot",
-      "original_category": "professional_chaos",
-      "destination_category": "adventure_professions",
-      "reason": "Cross-category duplicate; primary category is 'adventure_professions'.",
+      "original_text": "Eega",
+      "final_text": "Eega",
+      "original_category": "indian_cinema",
+      "destination_category": "tollywood_movies",
+      "reason": "Cross-category duplicate; primary category is 'tollywood_movies'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Angelina Jolie",
+      "final_text": "Angelina Jolie",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Anne Hathaway",
+      "final_text": "Anne Hathaway",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Benedict Cumberbatch",
+      "final_text": "Benedict Cumberbatch",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Brad Pitt",
+      "final_text": "Brad Pitt",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Chris Evans",
+      "final_text": "Chris Evans",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Chris Hemsworth",
+      "final_text": "Chris Hemsworth",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Christian Bale",
+      "final_text": "Christian Bale",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Deepika Padukone",
+      "final_text": "Deepika Padukone",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Dwayne Johnson",
+      "final_text": "Dwayne Johnson",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Emma Watson",
+      "final_text": "Emma Watson",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Gal Gadot",
+      "final_text": "Gal Gadot",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Hugh Jackman",
+      "final_text": "Hugh Jackman",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Irrfan Khan",
+      "final_text": "Irrfan Khan",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Jason Momoa",
+      "final_text": "Jason Momoa",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Jennifer Aniston",
+      "final_text": "Jennifer Aniston",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Jennifer Lawrence",
+      "final_text": "Jennifer Lawrence",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Johnny Depp",
+      "final_text": "Johnny Depp",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Keanu Reeves",
+      "final_text": "Keanu Reeves",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Leonardo DiCaprio",
+      "final_text": "Leonardo DiCaprio",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Morgan Freeman",
+      "final_text": "Morgan Freeman",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Natalie Portman",
+      "final_text": "Natalie Portman",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Priyanka Chopra",
+      "final_text": "Priyanka Chopra",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Robert Downey Jr",
+      "final_text": "Robert Downey Jr",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Ryan Reynolds",
+      "final_text": "Ryan Reynolds",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Scarlett Johansson",
+      "final_text": "Scarlett Johansson",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Shah Rukh Khan",
+      "final_text": "Shah Rukh Khan",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Tom Cruise",
+      "final_text": "Tom Cruise",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Will Smith",
+      "final_text": "Will Smith",
+      "original_category": "hollywood_actors",
+      "destination_category": "global_celebrities",
+      "reason": "Cross-category duplicate; primary category is 'global_celebrities'.",
+      "classification": "CROSS_CATEGORY_DUPLICATE",
+      "confidence": 1.0
+    },
+    {
+      "action": "MOVED",
+      "original_text": "Surprise Party",
+      "final_text": "Surprise party",
+      "original_category": "indian_festivals",
+      "destination_category": "funny_situations",
+      "reason": "Cross-category duplicate; primary category is 'funny_situations'.",
       "classification": "CROSS_CATEGORY_DUPLICATE",
       "confidence": 1.0
     }

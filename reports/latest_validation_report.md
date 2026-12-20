@@ -1,159 +1,159 @@
 # LoL Charades Content Validation Report
 
-- Generated at: `2026-12-13T16:32:17.359040+00:00`
+- Generated at: `2026-12-20T08:39:25.089499+00:00`
 - Mode: `applied`
 
 ## Summary
 
 - Original categories: 25
-- Final categories: 25
-- Original prompts: 2832
-- Final prompts: 2873
-- Exact duplicates removed: 0
-- Near duplicates removed: 4
-- Semantic duplicates removed: 49
+- Final categories: 27
+- Original prompts: 2873
+- Final prompts: 3007
+- Exact duplicates removed: 1
+- Near duplicates removed: 0
+- Semantic duplicates removed: 8
 - Invalid prompts removed: 0
 - Weak prompts rewritten: 0
-- Prompts moved: 34
-- Categories merged: 5
+- Prompts moved: 59
+- Categories merged: 3
 - Categories retired: 0
 
 ## Category Summary
 
 - Bollywood Movies (`bollywood_hits`): 186 -> 186 [kept]
 - Kollywood Movies (`kollywood_hits`): 110 -> 110 [kept]
-- Tollywood Heroes (`tollywood_heroes`): 56 -> 77 [kept]
-- Hindi Punch Dialogues (`hindi_punches`): 367 -> 352 [kept]
+- Tollywood Heroes (`tollywood_heroes`): 77 -> 77 [kept]
+- Hindi Punch Dialogues (`hindi_punches`): 352 -> 352 [kept]
 - Animal Kingdom (`animals_wild`): 105 -> 105 [kept]
 - Sports World (`pro_sports`): 121 -> 121 [kept]
-- Global Cuisines (`global_cuisines`): 211 -> 209 [kept]
+- Global Cuisines (`global_cuisines`): 209 -> 209 [kept]
 - Modern Tech & Gadgets (`tech_modern`): 69 -> 69 [kept]
-- Mythology & Legends (`mythology_epic`): 148 -> 147 [kept]
-- Indian Cinema Hits (`indian_cinema`): 13 -> 15 [kept]
+- Mythology & Legends (`mythology_epic`): 147 -> 147 [kept]
+- Indian Cinema Hits (`indian_cinema`): 15 -> 16 [kept]
 - Global Icons (`global_celebrities`): 137 -> 137 [kept]
-- Kollywood Stars (`kollywood_heroes`): 117 -> 111 [kept]
-- Funny Situations (`funny_situations`): 269 -> 254 [kept]
-- Tamil Punch Dialogues (`tamil_punch`): 203 -> 189 [kept]
+- Kollywood Stars (`kollywood_heroes`): 111 -> 111 [kept]
+- Funny Situations (`funny_situations`): 254 -> 254 [kept]
+- Tamil Punch Dialogues (`tamil_punch`): 189 -> 181 [kept]
 - Global Landmarks (`world_traveler`): 109 -> 109 [kept]
 - Inner Feelings (`deep_emotions`): 83 -> 83 [kept]
-- Professional Life (`professional_chaos`): 33 -> 61 [kept]
-- Telugu Punch Dialogues (`telugu_punches`): 53 -> 76 [kept]
-- Daily Actions (`daily_actions`): 121 -> 120 [kept]
-- Modern Life (`tech_modern_lifestyle`): 59 -> 80 [kept]
+- Professional Life (`professional_chaos`): 61 -> 61 [kept]
+- Telugu Punch Dialogues (`telugu_punches`): 76 -> 76 [kept]
+- Daily Actions (`daily_actions`): 120 -> 120 [kept]
+- Modern Life (`tech_modern_lifestyle`): 80 -> 80 [kept]
 - Tollywood Blockbusters (`tollywood_movies`): 60 -> 60 [kept]
 - Mollywood Gems (`mollywood_movies`): 64 -> 64 [kept]
-- Hollywood Stars (`hollywood_actors`): 13 -> 13 [kept]
-- Adventure Jobs (`adventure_professions`): 58 -> 58 [kept]
+- Hollywood Stars (`hollywood_actors`): 13 -> 15 [kept]
+- Adventure Jobs (`adventure_professions`): 58 -> 80 [kept]
 - Nature and Science (`nature_wonders`): 67 -> 67 [kept]
+- Festivals & Celebrations (`indian_festivals`): 0 -> 58 [added]
+- Cartoons & Anime (`cartoons_animation`): 0 -> 59 [added]
 
 ## Merged Categories
 
-- `tollywood_heroes` (Tollywood Heroes) -> `tollywood_heroes` (Tollywood Heroes): Merged matching category ID
 - `indian_cinema` (Indian Cinema Hits) -> `indian_cinema` (Indian Cinema Hits): Merged matching category ID
-- `professional_chaos` (Professional Life) -> `professional_chaos` (Professional Life): Merged matching category ID
-- `telugu_punches` (Telugu Punch Dialogues) -> `telugu_punches` (Telugu Punch Dialogues): Merged matching category ID
-- `tech_modern_lifestyle` (Modern Life) -> `tech_modern_lifestyle` (Modern Life): Merged matching category ID
+- `hollywood_actors` (Hollywood Stars) -> `hollywood_actors` (Hollywood Stars): Merged matching category ID
+- `adventure_professions` (Adventure Jobs) -> `adventure_professions` (Adventure Jobs): Merged matching category ID
 
 ## Manual Review Required
 
-- [bollywood_hits] `Badlapur` (vs `Badla`): These are two distinct Indian films with different plots, titles, and thematic associations.
-- [bollywood_hits] `Mardaani` (vs `Maidaan`): These are two distinct Indian films; 'Maidaan' relates to sports/football, while 'Mardaani' relates to crime/action.
-- [bollywood_hits] `Masaan` (vs `Maidaan`): These are two distinct Indian films with completely different genres and subjects.
-- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): These are two films in the same franchise; while they share characters, they are separate cinematic entries with different plot lines.
-- [bollywood_hits] `Pink` (vs `Piku`): These are two distinct Indian films with unrelated themes and narratives.
-- [bollywood_hits] `Shaan` (vs `Masaan`): These are two distinct Indian films; one is a contemporary drama and the other is a classic action film.
-- [bollywood_hits] `Shaitaan` (vs `Shaan`): These are two distinct Indian films; while they sound somewhat similar, the concepts and genres are unrelated.
-- [kollywood_hits] `Ayan` (vs `Anniyan`): Two distinct Tamil films with completely different plots, genres, and characters.
-- [kollywood_hits] `Kabali` (vs `Kaala`): Both are iconic Rajinikanth gangster films directed by Pa. Ranjith, but represent unique acting prompts based on their specific character arcs.
-- [kollywood_hits] `Kadhalan` (vs `Kaadhal`): Different films with distinct narratives; only share similar phonetics in the title.
-- [kollywood_hits] `Kaththi` (vs `Kaithi`): Two distinct action films with very different central premises and acting motifs.
-- [kollywood_hits] `Nayagan` (vs `Ayan`): Ayan is a heist/action film; Nayagan is a classic crime drama. No thematic overlap.
-- [kollywood_hits] `Nayakan` (vs `Ayan`): Same reasoning as index 4; the spelling variation of 'Nayakan' does not change the distinct film identity.
-- [kollywood_hits] `Panchathanthiram` (vs `Agni Natchathiram`): Agni Natchathiram is an action-drama; Panchathanthiram is a comedy. Completely different acting prompts.
-- [kollywood_hits] `Raayan` (vs `Ayan`): Phonetically similar titles, but the movies have unrelated plots and character profiles.
-- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Both are significant Tamil films, but they belong to different genres and cultural settings.
-- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): These are two distinct Indian film actors with different public personas and mannerisms, despite sharing a common name suffix.
-- [tollywood_heroes] `Krishna` (vs `Balakrishna`): Balakrishna is a famous actor known for specific high-energy tropes, while Krishna is a mythological deity; they represent entirely different charades concepts.
-- [tollywood_heroes] `Ramakrishna` (vs `Balakrishna`): Balakrishna is a modern-day actor, whereas Ramakrishna refers to a 19th-century spiritual leader; the acting prompts for these would be completely different.
-- [hindi_punches] `Action stance` (vs `Acting style`): Acting style refers to a performance technique, while action stance refers to a specific physical posture.
-- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): These are distinct pop culture references ('Dhaakad' song vs 'Dhak Dhak' song).
-- [hindi_punches] `I love you 3000` (vs `I love you`): While both express love, 'I love you 3000' is a specific, distinct pop culture reference distinct from a general romantic statement.
-- [hindi_punches] `Kitne aadmi the` (vs `I am the king`): Unrelated movie dialogues from completely different contexts.
-- [hindi_punches] `Lights` (vs `Fight`): Completely different actions (conflict vs illumination).
-- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Both are Rajinikanth-related, but 'style' implies a mannerism while 'entry' implies a specific scene of walking onto screen.
-- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): Completely unrelated dialogue snippets from different films.
-- [animals_wild] `Seahorse` (vs `Horse`): While both share the name 'horse', they represent vastly different physical movements and scales (a terrestrial mammal versus a small, vertical aquatic creature), leading to distinct charade acting techniques.
-- [pro_sports] `Boxing` (vs `Bowling`): These are two entirely distinct sports involving different equipment and physical motions.
-- [pro_sports] `Coach` (vs `Catch`): These are distinct actions/roles with no conceptual overlap.
-- [pro_sports] `Kickboxing` (vs `Boxing`): Both are combat sports, but the physical acting prompts differ significantly due to the inclusion of leg strikes in one.
-- [pro_sports] `Racket` (vs `Cricket`): Cricket is a sport, while a racket is a piece of sports equipment; the actions are fundamentally different.
-- [pro_sports] `Rowing` (vs `Bowling`): Bowling involves rolling a ball down a lane; rowing involves pulling oars in water.
-- [pro_sports] `Skiing` (vs `Sailing`): Sailing involves water and wind equipment; skiing involves snow and slopes.
-- [pro_sports] `Skydiving` (vs `Diving`): Both involve a 'diving' motion, but one is a water sport and the other is an airborne sport with a parachute.
-- [pro_sports] `Snowboarding` (vs `Skateboarding`): Both are board-based sports with similar body stance and balance, but they occur on distinct surfaces (concrete vs snow).
-- [pro_sports] `Softball` (vs `Football`): These are two distinct ball games with different rules and physical acting mechanics.
-- [pro_sports] `Squash` (vs `Smash`): Smash is a broad action verb, whereas Squash is a specific racket sport.
-- [global_cuisines] `Bao` (vs `Bacon`): Bacon is a breakfast meat; Bao is a steamed bun. Entirely different culinary concepts.
-- [global_cuisines] `Caviar` (vs `Avial`): Avial is a South Indian vegetable stew; Caviar is fish roe.
+- [bollywood_hits] `Badlapur` (vs `Badla`): These are two distinct Indian films with different thematic contents, despite a slight phonetic similarity.
+- [bollywood_hits] `Mardaani` (vs `Maidaan`): These are distinct films with completely different plotlines and themes (sports drama vs. crime thriller).
+- [bollywood_hits] `Masaan` (vs `Maidaan`): These are two completely unrelated films with different cultural and thematic contexts.
+- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): These are two films in the same franchise; while the branding is related, they represent distinct acting prompts due to different plot points and ensemble casts.
+- [bollywood_hits] `Pink` (vs `Piku`): These are distinct films with no thematic or narrative overlap.
+- [bollywood_hits] `Shaan` (vs `Masaan`): These are two completely unrelated films from different eras with no shared acting concepts.
+- [bollywood_hits] `Shaitaan` (vs `Shaan`): These are distinct films with unrelated plots and genres.
+- [kollywood_hits] `Ayan` (vs `Anniyan`): Two distinct Tamil films with different plots, characters, and acting requirements.
+- [kollywood_hits] `Kabali` (vs `Kaala`): Both are Rajinikanth gangster films directed by Pa. Ranjith, but represent distinct character archetypes and storylines.
+- [kollywood_hits] `Kadhalan` (vs `Kaadhal`): Both titles relate to the theme of 'Love' (Kaadhal means love, Kadhalan means lover/boyfriend), but are distinct movie titles.
+- [kollywood_hits] `Kaththi` (vs `Kaithi`): Distinct Tamil films with unrelated plot lines and character concepts.
+- [kollywood_hits] `Nayagan` (vs `Ayan`): Completely unrelated films in terms of genre, plot, and acting style.
+- [kollywood_hits] `Nayakan` (vs `Ayan`): Completely unrelated films in terms of genre, plot, and acting style.
+- [kollywood_hits] `Panchathanthiram` (vs `Agni Natchathiram`): Two distinct films with unrelated themes; the titles share a rhythmic similarity but the concepts are unrelated.
+- [kollywood_hits] `Raayan` (vs `Ayan`): Two distinct films with unrelated plots, despite a slight phonetic similarity in titles.
+- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Distinct films with completely different narratives and character archetypes.
+- [tollywood_heroes] `Ramakrishna` (vs `Balakrishna`): These are two distinct historical/religious figures with unique acting personas and identifiers, unrelated in terms of charades movement.
+- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): These are two distinct Indian actors with unique filmographies and acting styles, unrelated to each other in a charades context.
+- [hindi_punches] `Action stance` (vs `Acting style`): An acting style refers to a manner of performance, whereas an action stance is a physical posture; they require different physical representations.
+- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): These are two distinct cultural/filmi phrases ('Dhaakad hai' from Dangal vs 'Dhak Dhak' song), which are unique recognizable prompts.
+- [hindi_punches] `I love you 3000` (vs `I love you`): Both express love, but 'I love you' is generic, while 'I love you 3000' is a specific pop-culture reference requiring a distinct hand gesture.
+- [hindi_punches] `Kitne aadmi the` (vs `I am the king`): These are two completely unrelated iconic movie dialogues from different films.
+- [hindi_punches] `Lights` (vs `Fight`): A physical fight and the noun 'lights' have no overlapping conceptual or physical acting elements.
+- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Both refer to Rajinikanth's screen persona, but 'style' implies a general mannerism while 'entry' is a specific, dramatic scene type.
+- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): These are two distinct, unrelated iconic Bollywood dialogue prompts.
+- [animals_wild] `Seahorse` (vs `Horse`): While both share a name, a horse is a terrestrial mammal and a seahorse is a marine fish; they have entirely different physical forms and movement characteristics for acting.
+- [pro_sports] `Boxing` (vs `Bowling`): Bowling involves rolling a heavy ball down a lane; boxing involves punching. Distinct physical motions.
+- [pro_sports] `Coach` (vs `Catch`): Catch involves throwing/receiving an object; coach involves gesturing and directing. Distinct actions.
+- [pro_sports] `Kickboxing` (vs `Boxing`): Both are combat sports, but boxing is limited to hand strikes, while kickboxing involves leg strikes.
+- [pro_sports] `Racket` (vs `Cricket`): Cricket is a field sport with a bat/ball; racket refers to the tool used in tennis/squash. Conceptually unrelated as charades prompts.
+- [pro_sports] `Rowing` (vs `Bowling`): Bowling involves rolling a ball; rowing involves pulling oars. Completely different mechanics.
+- [pro_sports] `Skiing` (vs `Sailing`): Sailing involves handling ropes and a boat; skiing involves moving on snow-covered slopes. Different environments and tools.
+- [pro_sports] `Skydiving` (vs `Diving`): Both involve a 'diving' motion, but one is into water (swimming) and one is from an aircraft (falling).
+- [pro_sports] `Snowboarding` (vs `Skateboarding`): Both are board-based sports with similar stance, but use different equipment and surfaces (wheels on concrete vs. board on snow).
+- [pro_sports] `Softball` (vs `Football`): Different sports with distinct motions: football involves running/kicking/tackling; softball involves hitting/pitching.
+- [pro_sports] `Squash` (vs `Smash`): Smash is a generic action (breaking something), while Squash is a specific racket sport.
+- [global_cuisines] `Bao` (vs `Bacon`): Bacon is a meat product; Bao is a steamed bun. Different physical acting prompts.
+- [global_cuisines] `Caviar` (vs `Avial`): Avial is a mixed vegetable dish; Caviar is fish roe. Unrelated culinary concepts.
 - [global_cuisines] `Chapati` (vs `Chai`): Chai is a beverage; Chapati is a flatbread.
-- [global_cuisines] `Cupcake` (vs `Cake`): Both are baked desserts, but a standard cake and a small cupcake imply different physical acting gestures.
-- [global_cuisines] `Kimchi` (vs `Khichdi`): Khichdi is a rice and lentil porridge; Kimchi is fermented cabbage.
-- [global_cuisines] `Pancake` (vs `Cake`): Both are cake-based, but pancakes involve flipping on a griddle while cakes involve baking/slicing.
+- [global_cuisines] `Cupcake` (vs `Cake`): Both are baked goods, but acting out a large cake versus a small handheld cupcake provides distinct movements.
+- [global_cuisines] `Kimchi` (vs `Khichdi`): Khichdi is a rice/lentil porridge; Kimchi is fermented cabbage.
+- [global_cuisines] `Pancake` (vs `Cake`): Both are flour-based desserts, but the preparation and eating style for a standard cake versus a thin pancake are distinct.
 - [global_cuisines] `Papaya` (vs `Papad`): Papad is a thin, crisp disc; Papaya is a fruit.
-- [global_cuisines] `Popcorn` (vs `Corn`): Corn on the cob is a vegetable; popcorn involves the popping action and eating a snack.
-- [global_cuisines] `Tea` (vs `Steak`): Steak is a cut of meat; Tea is a liquid beverage.
-- [mythology_epic] `Ambika` (vs `Amba`): These are distinct mythological figures with different identities and stories.
-- [mythology_epic] `Asura` (vs `Apsara`): Apsara (celestial nymph) and Asura (demon) are opposites in nature and mythology.
-- [mythology_epic] `Bhishma` (vs `Bhima`): Two entirely separate characters from the Mahabharata.
-- [mythology_epic] `Brahma` (vs `Bhima`): Bhima is a Pandava prince; Brahma is the Creator deity.
-- [mythology_epic] `Gandharva` (vs `Gandhari`): Gandhari is a human queen; Gandharvas are celestial beings.
+- [global_cuisines] `Popcorn` (vs `Corn`): Popcorn is a processed derivative of corn; the acting prompt for harvesting/eating corn on the cob vs eating popcorn is different.
+- [global_cuisines] `Tea` (vs `Steak`): Steak is a solid meat; Tea is a liquid beverage.
+- [mythology_epic] `Ambika` (vs `Amba`): Two distinct mythological characters from the Mahabharata.
+- [mythology_epic] `Asura` (vs `Apsara`): Apsaras are celestial nymphs; Asuras are demonic beings.
+- [mythology_epic] `Bhishma` (vs `Bhima`): Bhima is a Pandava prince; Bhishma is a patriarch of the Kuru clan.
+- [mythology_epic] `Brahma` (vs `Bhima`): Bhima is a warrior; Brahma is a creator deity.
+- [mythology_epic] `Gandharva` (vs `Gandhari`): Gandhari is a human queen; Gandharva is a class of celestial beings.
 - [mythology_epic] `Indrajit` (vs `Indra`): Indra is the king of gods; Indrajit is a demon prince (son of Ravana).
-- [mythology_epic] `Karna` (vs `Arjuna`): Two distinct heroic figures/rivals in the Mahabharata.
+- [mythology_epic] `Karna` (vs `Arjuna`): Two distinct rival warriors from the Mahabharata.
 - [mythology_epic] `Kurma` (vs `Kubera`): Kubera is the god of wealth; Kurma is the tortoise avatar of Vishnu.
-- [mythology_epic] `Lakshmi` (vs `Lakshmana`): Lakshmana is a human prince; Lakshmi is a supreme goddess.
-- [mythology_epic] `Radha` (vs `Brahma`): Brahma is a creator deity; Radha is a divine consort.
-- [mythology_epic] `Rama` (vs `Amba`): Amba is a specific character from the Mahabharata; Rama is the avatar of Vishnu.
-- [mythology_epic] `Sahadeva` (vs `Kamadeva`): Kamadeva is the god of love; Sahadeva is one of the Pandava brothers.
-- [mythology_epic] `Shani` (vs `Shakuni`): Shakuni is a villainous character; Shani is a celestial deity/planet.
-- [mythology_epic] `Shanidev` (vs `Sahadeva`): Sahadeva is a Pandava brother; Shanidev is the deity of Saturn.
-- [mythology_epic] `Surya` (vs `Asura`): Asura (demon) and Surya (sun god) are distinct entities.
-- [mythology_epic] `Vali` (vs `Kali`): Kali is a goddess/demoness; Vali is a monkey king.
-- [mythology_epic] `Valmiki` (vs `Vali`): Vali is a monkey king; Valmiki is the author of the Ramayana.
-- [mythology_epic] `Varaha` (vs `Radha`): Radha is a divine consort; Varaha is the boar avatar of Vishnu.
-- [mythology_epic] `Varuna` (vs `Arjuna`): Arjuna is a human warrior; Varuna is a cosmic deity of water/oceans.
-- [mythology_epic] `Yaksha` (vs `Vyasa`): Vyasa is a sage; Yaksha is a class of nature spirit.
-- [mythology_epic] `Yama` (vs `Amba`): Amba is a female character; Yama is the god of death.
-- [kollywood_heroes] `Jayasurya` (vs `Jayaram`): Two distinct South Indian actors with different public personas.
-- [kollywood_heroes] `Manivannan` (vs `Manikandan`): Two distinct South Indian actors with different public personas.
-- [kollywood_heroes] `Sivakumar` (vs `Sasikumar`): Two distinct South Indian actors from different generations/styles.
-- [kollywood_heroes] `Suriya Sivakumar` (vs `Sasikumar`): Sasikumar (director/actor) and Suriya Sivakumar are distinct individuals.
-- [kollywood_heroes] `Vikranth` (vs `Vijayakanth`): Vijayakanth and Vikranth are two distinct actors with different acting styles.
-- [kollywood_heroes] `Vishal` (vs `Vimal`): Two distinct South Indian actors.
-- [funny_situations] `Awkward wave back` (vs `Awkward wave`): Initiating a wave vs. responding to one are distinct social interactions.
-- [funny_situations] `Getting haircut gone wrong` (vs `Getting haircut`): A standard haircut is a neutral experience, while a 'gone wrong' scenario requires expressive frustration/shock.
-- [funny_situations] `Opening champagne bottle wrong` (vs `Opening a champagne bottle`): Standard vs. comedic/failed performance require different emotional portrayals.
-- [funny_situations] `Painting a wall` (vs `Catching a ball`): Completely unrelated activities.
-- [funny_situations] `Petting a dog` (vs `Getting a wedgie`): Completely unrelated activities.
-- [funny_situations] `Putting on a tie` (vs `Cutting own hair`): Completely unrelated activities.
-- [funny_situations] `Spilling coffee on shirt` (vs `Spilling coffee`): Spilling coffee is a general action; spilling on a shirt adds a specific, more intense reaction element.
-- [funny_situations] `Surprise party fail` (vs `Surprise party`): A general surprise party is a happy scene; a 'fail' version changes the tone entirely.
-- [funny_situations] `Talking to self` (vs `Caught talking to self`): Being caught changes the context from internal monologue to social embarrassment.
-- [funny_situations] `Waking up late for work` (vs `Waking up late`): Waking up late is a physical state; late for work adds a specific sense of urgency/panic.
-- [tamil_punch] `Appo` (vs `Appa`): Appa (Father) and Appo (Then) are distinct linguistic concepts.
-- [tamil_punch] `Edhukku` (vs `Edhu`): Edhu (What/Which) and Edhukku (Why) represent different questions.
-- [tamil_punch] `Enna solra` (vs `Enna Da Solra`): One is an expression of shock/incredulity, the other a general question.
-- [tamil_punch] `Ennatha solla` (vs `Enna Da Solra`): Asking 'What are you saying' vs 'What is there to say' are different conversational beats.
-- [tamil_punch] `Eppo` (vs `Appo`): Appo (Then) and Eppo (When) are different temporal markers.
-- [tamil_punch] `Ippo` (vs `Appo`): Appo (Then) and Ippo (Now) are opposite time markers.
-- [tamil_punch] `Kedi` (vs `Epdi`): Epdi (How) and Kedi (Villain/Rascal) are completely unrelated concepts.
-- [tamil_punch] `Nanba` (vs `Namban`): Namban (Believer) vs Nanba (Friend).
-- [tamil_punch] `Nanbenda` (vs `Nanba`): Nanba (Friend) vs Nanbenda (Friendship).
-- [tamil_punch] `Poi` (vs `Po`): Po (Go) and Poi (Lie/Going) have different primary meanings.
-- [tamil_punch] `Poidu` (vs `Poi`): Poi (Lie) and Poidu (Go away/Finish it).
-- [tamil_punch] `Semme` (vs `Semma`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- [tamil_punch] `Seri` (vs `Sari`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- [tamil_punch] `Summa` (vs `Semma`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- [tamil_punch] `Summa adhirudhu illa` (vs `Summa adhirudhu`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- [tamil_punch] `Suriya` (vs `Sura`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- [tamil_punch] `Thalaivar Mass` (vs `Enna thalaiva`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18.284343764s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}); retained for review.
-- ... and 25 more (see JSON report)
+- [mythology_epic] `Lakshmi` (vs `Lakshmana`): Lakshmana is a human prince; Lakshmi is a goddess.
+- [mythology_epic] `Radha` (vs `Brahma`): Brahma is a male creator deity; Radha is a female devotee/goddess.
+- [mythology_epic] `Rama` (vs `Amba`): Amba is a female character; Rama is a male avatar of Vishnu.
+- [mythology_epic] `Sahadeva` (vs `Kamadeva`): Kamadeva is the god of love; Sahadeva is a Pandava brother.
+- [mythology_epic] `Shani` (vs `Shakuni`): Shakuni is a villainous character; Shani is a celestial deity representing Saturn.
+- [mythology_epic] `Shanidev` (vs `Sahadeva`): Sahadeva is a Pandava prince; Shanidev is the deity of Saturn.
+- [mythology_epic] `Surya` (vs `Asura`): Asura is a class of beings; Surya is the sun god.
+- [mythology_epic] `Vali` (vs `Kali`): Kali is a goddess; Vali is a Vanara king.
+- [mythology_epic] `Valmiki` (vs `Vali`): Vali is a mythological king; Valmiki is the author of the Ramayana.
+- [mythology_epic] `Varaha` (vs `Radha`): Radha is a goddess; Varaha is the boar avatar of Vishnu.
+- [mythology_epic] `Varuna` (vs `Arjuna`): Arjuna is a human warrior; Varuna is a god of water/oceans.
+- [mythology_epic] `Yaksha` (vs `Vyasa`): Vyasa is a sage; Yaksha is a class of nature spirits.
+- [mythology_epic] `Yama` (vs `Amba`): Amba is a human princess; Yama is the god of death.
+- [kollywood_heroes] `Jayasurya` (vs `Jayaram`): These are two distinct South Indian film actors with different careers and physical personas.
+- [kollywood_heroes] `Manivannan` (vs `Manikandan`): These are two distinct, well-known Tamil film actors with completely different acting styles and filmographies.
+- [kollywood_heroes] `Sivakumar` (vs `Sasikumar`): Sasikumar and Sivakumar are two different actors from different generations of Tamil cinema.
+- [kollywood_heroes] `Suriya Sivakumar` (vs `Sasikumar`): Sasikumar (director/actor) and Suriya Sivakumar (superstar actor) are distinct individuals with different acting prompts.
+- [kollywood_heroes] `Vikranth` (vs `Vijayakanth`): Vijayakanth and Vikranth are two different actors; the similarity in name does not constitute a shared charades concept.
+- [funny_situations] `Awkward wave back` (vs `Awkward wave`): Both involve the same social interaction, but the 'wave back' implies a specific reactionary context compared to the general awkwardness of initiating or responding to a wave.
+- [funny_situations] `Getting haircut gone wrong` (vs `Getting haircut`): One is a standard grooming activity, the other introduces an emotional and physical shift toward frustration or disaster.
+- [funny_situations] `Opening champagne bottle wrong` (vs `Opening a champagne bottle`): The mechanic of opening the bottle is similar, but the 'wrong' variant requires a distinct sequence of failure or mess-making.
+- [funny_situations] `Painting a wall` (vs `Catching a ball`): These are completely different actions with no shared theme beyond a slight phonetic rhyme.
+- [funny_situations] `Petting a dog` (vs `Getting a wedgie`): These are unrelated physical actions.
+- [funny_situations] `Putting on a tie` (vs `Cutting own hair`): These are unrelated physical actions.
+- [funny_situations] `Spilling coffee on shirt` (vs `Spilling coffee`): Spilling coffee is a general action; adding 'on shirt' provides a specific focus and a reaction to the garment, making the acting sequence different.
+- [funny_situations] `Surprise party fail` (vs `Surprise party`): A surprise party is the setup, whereas a surprise party fail involves a specific comedic climax or narrative subversion.
+- [funny_situations] `Talking to self` (vs `Caught talking to self`): Talking to self is an internal action, while being 'caught' involves a secondary, external social reaction.
+- [funny_situations] `Waking up late for work` (vs `Waking up late`): General waking up late is a broad concept; waking up late for work adds a sense of urgency and panic that distinguishes the acting style.
+- [tamil_punch] `Appo` (vs `Appa`): Appa (father) and Appo (then) are distinct Tamil words with different meanings.
+- [tamil_punch] `Edhukku` (vs `Edhu`): Edhu means 'which' and Edhukku means 'why'; related to interrogatives but distinct concepts.
+- [tamil_punch] `Ennatha solla` (vs `Enna Da Solra`): Both express disbelief, but 'Enna da solra' is a specific question while 'Ennatha solla' is an expression of exasperation.
+- [tamil_punch] `Eppo` (vs `Appo`): Appo (then) and Eppo (when) have different temporal meanings.
+- [tamil_punch] `Ippo` (vs `Appo`): Appo (then) and Ippo (now) are antonyms.
+- [tamil_punch] `Kedi` (vs `Epdi`): Epdi (how) and Kedi (villain/rascal) are completely unrelated.
+- [tamil_punch] `Nanba` (vs `Namban`): Namban refers to a believer/trustworthy person, while Nanba is a friend; distinct concepts.
+- [tamil_punch] `Nanbenda` (vs `Nanba`): Nanba is 'friend', Nanbenda is 'we are friends'; same root but different intensity/usage.
+- [tamil_punch] `Poi` (vs `Po`): Po (go) vs Poi (lie/fake); distinct actions.
+- [tamil_punch] `Poidu` (vs `Poi`): Poi (lie) vs Poidu (go away); distinct actions.
+- [tamil_punch] `Summa` (vs `Semma`): Semma means 'awesome', Summa means 'just/quiet'; unrelated.
+- [tamil_punch] `Suriya` (vs `Sura`): Sura is a film/shark, Suriya is an actor; unrelated proper nouns.
+- [tamil_punch] `Thalaivar Mass` (vs `Enna thalaiva`): Both relate to fan culture/hero worship, but are distinct acting prompts.
+- [tamil_punch] `Vaazhga` (vs `Aaha`): Aaha (exclamation of wonder) vs Vaazhga (blessing/wish); different expressions.
+- [tamil_punch] `Vettai` (vs `Vetri`): Vetri (victory) and Vettai (hunt) are distinct actions.
+- [world_traveler] `India Gate` (vs `Gateway of India`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
+- [world_traveler] `Leaning Tower of Pisa` (vs `Leaning Tower`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
+- [world_traveler] `Parthenon` (vs `Pantheon`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
+- [deep_emotions] `Content` (vs `Confident`): Confident represents self-assurance and posture, while Content represents satisfaction and peace; these evoke different emotional expressions.
+- ... and 17 more (see JSON report)
