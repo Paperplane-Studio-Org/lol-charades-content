@@ -1,21 +1,21 @@
 # LoL Charades Content Validation Report
 
-- Generated at: `2026-12-20T08:39:25.089499+00:00`
+- Generated at: `2026-12-27T09:18:20.396384+00:00`
 - Mode: `applied`
 
 ## Summary
 
-- Original categories: 25
-- Final categories: 27
-- Original prompts: 2873
-- Final prompts: 3007
-- Exact duplicates removed: 1
+- Original categories: 27
+- Final categories: 28
+- Original prompts: 3007
+- Final prompts: 3105
+- Exact duplicates removed: 0
 - Near duplicates removed: 0
-- Semantic duplicates removed: 8
+- Semantic duplicates removed: 5
 - Invalid prompts removed: 0
 - Weak prompts rewritten: 0
-- Prompts moved: 59
-- Categories merged: 3
+- Prompts moved: 60
+- Categories merged: 4
 - Categories retired: 0
 
 ## Category Summary
@@ -29,131 +29,133 @@
 - Global Cuisines (`global_cuisines`): 209 -> 209 [kept]
 - Modern Tech & Gadgets (`tech_modern`): 69 -> 69 [kept]
 - Mythology & Legends (`mythology_epic`): 147 -> 147 [kept]
-- Indian Cinema Hits (`indian_cinema`): 15 -> 16 [kept]
+- Indian Cinema Hits (`indian_cinema`): 16 -> 16 [kept]
 - Global Icons (`global_celebrities`): 137 -> 137 [kept]
 - Kollywood Stars (`kollywood_heroes`): 111 -> 111 [kept]
 - Funny Situations (`funny_situations`): 254 -> 254 [kept]
-- Tamil Punch Dialogues (`tamil_punch`): 189 -> 181 [kept]
-- Global Landmarks (`world_traveler`): 109 -> 109 [kept]
+- Tamil Punch Dialogues (`tamil_punch`): 181 -> 180 [kept]
+- Global Landmarks (`world_traveler`): 109 -> 107 [kept]
 - Inner Feelings (`deep_emotions`): 83 -> 83 [kept]
 - Professional Life (`professional_chaos`): 61 -> 61 [kept]
-- Telugu Punch Dialogues (`telugu_punches`): 76 -> 76 [kept]
+- Telugu Punch Dialogues (`telugu_punches`): 76 -> 75 [kept]
 - Daily Actions (`daily_actions`): 120 -> 120 [kept]
 - Modern Life (`tech_modern_lifestyle`): 80 -> 80 [kept]
 - Tollywood Blockbusters (`tollywood_movies`): 60 -> 60 [kept]
 - Mollywood Gems (`mollywood_movies`): 64 -> 64 [kept]
-- Hollywood Stars (`hollywood_actors`): 13 -> 15 [kept]
-- Adventure Jobs (`adventure_professions`): 58 -> 80 [kept]
+- Hollywood Stars (`hollywood_actors`): 15 -> 17 [kept]
+- Adventure Jobs (`adventure_professions`): 80 -> 80 [kept]
 - Nature and Science (`nature_wonders`): 67 -> 67 [kept]
-- Festivals & Celebrations (`indian_festivals`): 0 -> 58 [added]
-- Cartoons & Anime (`cartoons_animation`): 0 -> 59 [added]
+- Festivals & Celebrations (`indian_festivals`): 58 -> 79 [kept]
+- Cartoons & Anime (`cartoons_animation`): 59 -> 80 [kept]
+- Superheroes & Villains (`superheroes_universe`): 0 -> 58 [added]
 
 ## Merged Categories
 
 - `indian_cinema` (Indian Cinema Hits) -> `indian_cinema` (Indian Cinema Hits): Merged matching category ID
 - `hollywood_actors` (Hollywood Stars) -> `hollywood_actors` (Hollywood Stars): Merged matching category ID
-- `adventure_professions` (Adventure Jobs) -> `adventure_professions` (Adventure Jobs): Merged matching category ID
+- `indian_festivals` (Festivals & Celebrations) -> `indian_festivals` (Festivals & Celebrations): Merged matching category ID
+- `cartoons_animation` (Cartoons & Anime) -> `cartoons_animation` (Cartoons & Anime): Merged matching category ID
 
 ## Manual Review Required
 
-- [bollywood_hits] `Badlapur` (vs `Badla`): These are two distinct Indian films with different thematic contents, despite a slight phonetic similarity.
-- [bollywood_hits] `Mardaani` (vs `Maidaan`): These are distinct films with completely different plotlines and themes (sports drama vs. crime thriller).
-- [bollywood_hits] `Masaan` (vs `Maidaan`): These are two completely unrelated films with different cultural and thematic contexts.
-- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): These are two films in the same franchise; while the branding is related, they represent distinct acting prompts due to different plot points and ensemble casts.
-- [bollywood_hits] `Pink` (vs `Piku`): These are distinct films with no thematic or narrative overlap.
-- [bollywood_hits] `Shaan` (vs `Masaan`): These are two completely unrelated films from different eras with no shared acting concepts.
-- [bollywood_hits] `Shaitaan` (vs `Shaan`): These are distinct films with unrelated plots and genres.
-- [kollywood_hits] `Ayan` (vs `Anniyan`): Two distinct Tamil films with different plots, characters, and acting requirements.
-- [kollywood_hits] `Kabali` (vs `Kaala`): Both are Rajinikanth gangster films directed by Pa. Ranjith, but represent distinct character archetypes and storylines.
-- [kollywood_hits] `Kadhalan` (vs `Kaadhal`): Both titles relate to the theme of 'Love' (Kaadhal means love, Kadhalan means lover/boyfriend), but are distinct movie titles.
-- [kollywood_hits] `Kaththi` (vs `Kaithi`): Distinct Tamil films with unrelated plot lines and character concepts.
-- [kollywood_hits] `Nayagan` (vs `Ayan`): Completely unrelated films in terms of genre, plot, and acting style.
-- [kollywood_hits] `Nayakan` (vs `Ayan`): Completely unrelated films in terms of genre, plot, and acting style.
-- [kollywood_hits] `Panchathanthiram` (vs `Agni Natchathiram`): Two distinct films with unrelated themes; the titles share a rhythmic similarity but the concepts are unrelated.
-- [kollywood_hits] `Raayan` (vs `Ayan`): Two distinct films with unrelated plots, despite a slight phonetic similarity in titles.
-- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): Distinct films with completely different narratives and character archetypes.
-- [tollywood_heroes] `Ramakrishna` (vs `Balakrishna`): These are two distinct historical/religious figures with unique acting personas and identifiers, unrelated in terms of charades movement.
-- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): These are two distinct Indian actors with unique filmographies and acting styles, unrelated to each other in a charades context.
-- [hindi_punches] `Action stance` (vs `Acting style`): An acting style refers to a manner of performance, whereas an action stance is a physical posture; they require different physical representations.
-- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): These are two distinct cultural/filmi phrases ('Dhaakad hai' from Dangal vs 'Dhak Dhak' song), which are unique recognizable prompts.
-- [hindi_punches] `I love you 3000` (vs `I love you`): Both express love, but 'I love you' is generic, while 'I love you 3000' is a specific pop-culture reference requiring a distinct hand gesture.
-- [hindi_punches] `Kitne aadmi the` (vs `I am the king`): These are two completely unrelated iconic movie dialogues from different films.
-- [hindi_punches] `Lights` (vs `Fight`): A physical fight and the noun 'lights' have no overlapping conceptual or physical acting elements.
-- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Both refer to Rajinikanth's screen persona, but 'style' implies a general mannerism while 'entry' is a specific, dramatic scene type.
-- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): These are two distinct, unrelated iconic Bollywood dialogue prompts.
-- [animals_wild] `Seahorse` (vs `Horse`): While both share a name, a horse is a terrestrial mammal and a seahorse is a marine fish; they have entirely different physical forms and movement characteristics for acting.
-- [pro_sports] `Boxing` (vs `Bowling`): Bowling involves rolling a heavy ball down a lane; boxing involves punching. Distinct physical motions.
-- [pro_sports] `Coach` (vs `Catch`): Catch involves throwing/receiving an object; coach involves gesturing and directing. Distinct actions.
-- [pro_sports] `Kickboxing` (vs `Boxing`): Both are combat sports, but boxing is limited to hand strikes, while kickboxing involves leg strikes.
-- [pro_sports] `Racket` (vs `Cricket`): Cricket is a field sport with a bat/ball; racket refers to the tool used in tennis/squash. Conceptually unrelated as charades prompts.
-- [pro_sports] `Rowing` (vs `Bowling`): Bowling involves rolling a ball; rowing involves pulling oars. Completely different mechanics.
-- [pro_sports] `Skiing` (vs `Sailing`): Sailing involves handling ropes and a boat; skiing involves moving on snow-covered slopes. Different environments and tools.
-- [pro_sports] `Skydiving` (vs `Diving`): Both involve a 'diving' motion, but one is into water (swimming) and one is from an aircraft (falling).
-- [pro_sports] `Snowboarding` (vs `Skateboarding`): Both are board-based sports with similar stance, but use different equipment and surfaces (wheels on concrete vs. board on snow).
-- [pro_sports] `Softball` (vs `Football`): Different sports with distinct motions: football involves running/kicking/tackling; softball involves hitting/pitching.
-- [pro_sports] `Squash` (vs `Smash`): Smash is a generic action (breaking something), while Squash is a specific racket sport.
-- [global_cuisines] `Bao` (vs `Bacon`): Bacon is a meat product; Bao is a steamed bun. Different physical acting prompts.
-- [global_cuisines] `Caviar` (vs `Avial`): Avial is a mixed vegetable dish; Caviar is fish roe. Unrelated culinary concepts.
-- [global_cuisines] `Chapati` (vs `Chai`): Chai is a beverage; Chapati is a flatbread.
-- [global_cuisines] `Cupcake` (vs `Cake`): Both are baked goods, but acting out a large cake versus a small handheld cupcake provides distinct movements.
-- [global_cuisines] `Kimchi` (vs `Khichdi`): Khichdi is a rice/lentil porridge; Kimchi is fermented cabbage.
-- [global_cuisines] `Pancake` (vs `Cake`): Both are flour-based desserts, but the preparation and eating style for a standard cake versus a thin pancake are distinct.
-- [global_cuisines] `Papaya` (vs `Papad`): Papad is a thin, crisp disc; Papaya is a fruit.
-- [global_cuisines] `Popcorn` (vs `Corn`): Popcorn is a processed derivative of corn; the acting prompt for harvesting/eating corn on the cob vs eating popcorn is different.
-- [global_cuisines] `Tea` (vs `Steak`): Steak is a solid meat; Tea is a liquid beverage.
-- [mythology_epic] `Ambika` (vs `Amba`): Two distinct mythological characters from the Mahabharata.
-- [mythology_epic] `Asura` (vs `Apsara`): Apsaras are celestial nymphs; Asuras are demonic beings.
-- [mythology_epic] `Bhishma` (vs `Bhima`): Bhima is a Pandava prince; Bhishma is a patriarch of the Kuru clan.
-- [mythology_epic] `Brahma` (vs `Bhima`): Bhima is a warrior; Brahma is a creator deity.
-- [mythology_epic] `Gandharva` (vs `Gandhari`): Gandhari is a human queen; Gandharva is a class of celestial beings.
-- [mythology_epic] `Indrajit` (vs `Indra`): Indra is the king of gods; Indrajit is a demon prince (son of Ravana).
-- [mythology_epic] `Karna` (vs `Arjuna`): Two distinct rival warriors from the Mahabharata.
-- [mythology_epic] `Kurma` (vs `Kubera`): Kubera is the god of wealth; Kurma is the tortoise avatar of Vishnu.
-- [mythology_epic] `Lakshmi` (vs `Lakshmana`): Lakshmana is a human prince; Lakshmi is a goddess.
-- [mythology_epic] `Radha` (vs `Brahma`): Brahma is a male creator deity; Radha is a female devotee/goddess.
-- [mythology_epic] `Rama` (vs `Amba`): Amba is a female character; Rama is a male avatar of Vishnu.
-- [mythology_epic] `Sahadeva` (vs `Kamadeva`): Kamadeva is the god of love; Sahadeva is a Pandava brother.
-- [mythology_epic] `Shani` (vs `Shakuni`): Shakuni is a villainous character; Shani is a celestial deity representing Saturn.
-- [mythology_epic] `Shanidev` (vs `Sahadeva`): Sahadeva is a Pandava prince; Shanidev is the deity of Saturn.
-- [mythology_epic] `Surya` (vs `Asura`): Asura is a class of beings; Surya is the sun god.
-- [mythology_epic] `Vali` (vs `Kali`): Kali is a goddess; Vali is a Vanara king.
-- [mythology_epic] `Valmiki` (vs `Vali`): Vali is a mythological king; Valmiki is the author of the Ramayana.
-- [mythology_epic] `Varaha` (vs `Radha`): Radha is a goddess; Varaha is the boar avatar of Vishnu.
-- [mythology_epic] `Varuna` (vs `Arjuna`): Arjuna is a human warrior; Varuna is a god of water/oceans.
-- [mythology_epic] `Yaksha` (vs `Vyasa`): Vyasa is a sage; Yaksha is a class of nature spirits.
-- [mythology_epic] `Yama` (vs `Amba`): Amba is a human princess; Yama is the god of death.
-- [kollywood_heroes] `Jayasurya` (vs `Jayaram`): These are two distinct South Indian film actors with different careers and physical personas.
-- [kollywood_heroes] `Manivannan` (vs `Manikandan`): These are two distinct, well-known Tamil film actors with completely different acting styles and filmographies.
-- [kollywood_heroes] `Sivakumar` (vs `Sasikumar`): Sasikumar and Sivakumar are two different actors from different generations of Tamil cinema.
-- [kollywood_heroes] `Suriya Sivakumar` (vs `Sasikumar`): Sasikumar (director/actor) and Suriya Sivakumar (superstar actor) are distinct individuals with different acting prompts.
-- [kollywood_heroes] `Vikranth` (vs `Vijayakanth`): Vijayakanth and Vikranth are two different actors; the similarity in name does not constitute a shared charades concept.
-- [funny_situations] `Awkward wave back` (vs `Awkward wave`): Both involve the same social interaction, but the 'wave back' implies a specific reactionary context compared to the general awkwardness of initiating or responding to a wave.
-- [funny_situations] `Getting haircut gone wrong` (vs `Getting haircut`): One is a standard grooming activity, the other introduces an emotional and physical shift toward frustration or disaster.
-- [funny_situations] `Opening champagne bottle wrong` (vs `Opening a champagne bottle`): The mechanic of opening the bottle is similar, but the 'wrong' variant requires a distinct sequence of failure or mess-making.
-- [funny_situations] `Painting a wall` (vs `Catching a ball`): These are completely different actions with no shared theme beyond a slight phonetic rhyme.
-- [funny_situations] `Petting a dog` (vs `Getting a wedgie`): These are unrelated physical actions.
-- [funny_situations] `Putting on a tie` (vs `Cutting own hair`): These are unrelated physical actions.
-- [funny_situations] `Spilling coffee on shirt` (vs `Spilling coffee`): Spilling coffee is a general action; adding 'on shirt' provides a specific focus and a reaction to the garment, making the acting sequence different.
-- [funny_situations] `Surprise party fail` (vs `Surprise party`): A surprise party is the setup, whereas a surprise party fail involves a specific comedic climax or narrative subversion.
-- [funny_situations] `Talking to self` (vs `Caught talking to self`): Talking to self is an internal action, while being 'caught' involves a secondary, external social reaction.
-- [funny_situations] `Waking up late for work` (vs `Waking up late`): General waking up late is a broad concept; waking up late for work adds a sense of urgency and panic that distinguishes the acting style.
-- [tamil_punch] `Appo` (vs `Appa`): Appa (father) and Appo (then) are distinct Tamil words with different meanings.
-- [tamil_punch] `Edhukku` (vs `Edhu`): Edhu means 'which' and Edhukku means 'why'; related to interrogatives but distinct concepts.
-- [tamil_punch] `Ennatha solla` (vs `Enna Da Solra`): Both express disbelief, but 'Enna da solra' is a specific question while 'Ennatha solla' is an expression of exasperation.
-- [tamil_punch] `Eppo` (vs `Appo`): Appo (then) and Eppo (when) have different temporal meanings.
-- [tamil_punch] `Ippo` (vs `Appo`): Appo (then) and Ippo (now) are antonyms.
-- [tamil_punch] `Kedi` (vs `Epdi`): Epdi (how) and Kedi (villain/rascal) are completely unrelated.
-- [tamil_punch] `Nanba` (vs `Namban`): Namban refers to a believer/trustworthy person, while Nanba is a friend; distinct concepts.
-- [tamil_punch] `Nanbenda` (vs `Nanba`): Nanba is 'friend', Nanbenda is 'we are friends'; same root but different intensity/usage.
-- [tamil_punch] `Poi` (vs `Po`): Po (go) vs Poi (lie/fake); distinct actions.
-- [tamil_punch] `Poidu` (vs `Poi`): Poi (lie) vs Poidu (go away); distinct actions.
-- [tamil_punch] `Summa` (vs `Semma`): Semma means 'awesome', Summa means 'just/quiet'; unrelated.
-- [tamil_punch] `Suriya` (vs `Sura`): Sura is a film/shark, Suriya is an actor; unrelated proper nouns.
-- [tamil_punch] `Thalaivar Mass` (vs `Enna thalaiva`): Both relate to fan culture/hero worship, but are distinct acting prompts.
-- [tamil_punch] `Vaazhga` (vs `Aaha`): Aaha (exclamation of wonder) vs Vaazhga (blessing/wish); different expressions.
-- [tamil_punch] `Vettai` (vs `Vetri`): Vetri (victory) and Vettai (hunt) are distinct actions.
-- [world_traveler] `India Gate` (vs `Gateway of India`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
-- [world_traveler] `Leaning Tower of Pisa` (vs `Leaning Tower`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
-- [world_traveler] `Parthenon` (vs `Pantheon`): Gemini semantic check failed (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13.519364038s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '13s'}]}}); retained for review.
-- [deep_emotions] `Content` (vs `Confident`): Confident represents self-assurance and posture, while Content represents satisfaction and peace; these evoke different emotional expressions.
-- ... and 17 more (see JSON report)
+- [bollywood_hits] `Badlapur` (vs `Badla`): These are two distinct Indian films with unrelated titles and themes; one is a 2015 thriller, the other refers to general revenge themes.
+- [bollywood_hits] `Mardaani` (vs `Maidaan`): These are two separate films with distinct titles and thematic content (sports drama vs. police thriller).
+- [bollywood_hits] `Masaan` (vs `Maidaan`): Distinct films with completely different subject matter, despite the minor phonetic similarity.
+- [bollywood_hits] `Phir Hera Pheri` (vs `Hera Pheri`): These are part of the same film franchise; while related, they represent different movie titles and distinct cinematic experiences.
+- [bollywood_hits] `Pink` (vs `Piku`): Distinct films with no relation other than superficial phonetic similarity.
+- [bollywood_hits] `Shaan` (vs `Masaan`): Unrelated films with no thematic or narrative overlap.
+- [bollywood_hits] `Shaitaan` (vs `Shaan`): Distinct films with completely different genres and subject matter.
+- [kollywood_hits] `Ayan` (vs `Anniyan`): Two distinct Tamil films with entirely different plots, characters, and acting tropes.
+- [kollywood_hits] `Kabali` (vs `Kaala`): Both are Rajinikanth gangster films directed by Pa. Ranjith, but involve distinct character portrayals and iconic imagery.
+- [kollywood_hits] `Kadhalan` (vs `Kaadhal`): Both titles translate to 'Love'/'Lover', but refer to different iconic films with unique acting motifs.
+- [kollywood_hits] `Kaththi` (vs `Kaithi`): These are distinct films with unrelated plots; phonetic similarity does not imply shared acting concepts.
+- [kollywood_hits] `Nayagan` (vs `Ayan`): Ayan (heist thriller) and Nayagan (crime drama) are unrelated films with distinct acting themes.
+- [kollywood_hits] `Nayakan` (vs `Ayan`): Ayan and Nayakan are distinct films with unrelated concepts.
+- [kollywood_hits] `Panchathanthiram` (vs `Agni Natchathiram`): These are entirely different movies with no shared themes or acting prompts.
+- [kollywood_hits] `Raayan` (vs `Ayan`): Despite the similar sound, these are two completely unrelated films with different acting requirements.
+- [kollywood_hits] `Thevar Magan` (vs `Pithamagan`): These films share only the suffix 'Magan', but have completely different cultural contexts and character archetypes.
+- [tollywood_heroes] `Ramakrishna` (vs `Balakrishna`): These are two distinct historical/religious figures; while both are names, they represent entirely different charades subjects.
+- [tollywood_heroes] `Srikanth` (vs `Rajinikanth`): These are two distinct South Indian actors with different iconic mannerisms and filmographies.
+- [hindi_punches] `Action stance` (vs `Acting style`): An acting style refers to a performance technique, while an action stance is a physical posture; these represent distinct charade prompts.
+- [hindi_punches] `Dhaka dhak` (vs `Dhaakad hai`): These are distinct pop culture phrases from different contexts ('Dhaakad' refers to strength, while 'Dhak Dhak' refers to a specific dance/song).
+- [hindi_punches] `I love you 3000` (vs `I love you`): While both are declarations of love, 'I love you 3000' is a specific pop-culture reference (Iron Man) that requires a different acting approach than the generic phrase.
+- [hindi_punches] `Kitne aadmi the` (vs `I am the king`): These are entirely different iconic Bollywood dialogue prompts requiring different character personas.
+- [hindi_punches] `Lights` (vs `Fight`): One is an action/conflict concept, the other is an object/visual concept.
+- [hindi_punches] `Thalaivar entry` (vs `Thalaiva style`): Both pertain to Rajinikanth's persona, but a 'style' involves general mannerisms while an 'entry' involves a specific, high-energy cinematic entrance.
+- [hindi_punches] `Yeh haath mujhe de` (vs `Tujhe dekha toh ye`): These are two completely unrelated iconic Bollywood dialogues ('DDLJ' song vs 'Sholay' villain dialogue).
+- [animals_wild] `Seahorse` (vs `Horse`): While both share the word 'horse', a horse is a land mammal and a seahorse is a marine fish; they represent biologically distinct creatures with entirely different physical characteristics and movements for a charades prompt.
+- [pro_sports] `Boxing` (vs `Bowling`): Bowling involves rolling a ball down a lane; boxing involves punching. Distinct physical motions.
+- [pro_sports] `Coach` (vs `Catch`): Catching is a physical action; coaching is a professional or leadership role involving instruction.
+- [pro_sports] `Kickboxing` (vs `Boxing`): Both are combat sports, but kickboxing specifically incorporates leg movements/kicks that boxing does not.
+- [pro_sports] `Racket` (vs `Cricket`): Cricket is a sport; a racket is a piece of equipment used in other sports.
+- [pro_sports] `Rowing` (vs `Bowling`): Bowling and rowing involve entirely different sets of muscles and mock props.
+- [pro_sports] `Skiing` (vs `Sailing`): Sailing takes place on water with a boat; skiing takes place on snow with skis.
+- [pro_sports] `Skydiving` (vs `Diving`): Both involve jumping into space, but diving implies water entry while skydiving implies free-falling through air.
+- [pro_sports] `Snowboarding` (vs `Skateboarding`): Both involve riding a board, but the terrain (pavement vs. snow) and stance/balance mechanics are distinct.
+- [pro_sports] `Softball` (vs `Football`): Football and softball are two distinct team sports with different rules and equipment.
+- [pro_sports] `Squash` (vs `Smash`): Smash is a general action; squash is a specific racquet sport.
+- [global_cuisines] `Bao` (vs `Bacon`): Bacon is a meat product; Bao is a steamed bun. Different physical preparation and eating gestures.
+- [global_cuisines] `Caviar` (vs `Avial`): Avial is a mixed vegetable stew; Caviar is fish eggs. Entirely different culinary concepts.
+- [global_cuisines] `Chapati` (vs `Chai`): Chai is a liquid beverage; Chapati is a solid flatbread. Distinct acting prompts.
+- [global_cuisines] `Cupcake` (vs `Cake`): Both are baked desserts, but a cake implies slicing a whole, while a cupcake is an individual portion.
+- [global_cuisines] `Kimchi` (vs `Khichdi`): Khichdi is a warm rice/lentil porridge; Kimchi is a cold, fermented vegetable side. Different textures and eating actions.
+- [global_cuisines] `Pancake` (vs `Cake`): Both are flour-based cakes, but pancake preparation involves a frying pan and flipping, while cake involves baking and frosting.
+- [global_cuisines] `Papaya` (vs `Papad`): Papad is a thin, crispy lentil wafer; Papaya is a fruit. Completely different items.
+- [global_cuisines] `Popcorn` (vs `Corn`): Both involve corn kernels, but corn on the cob involves holding a cob, whereas popcorn involves popping sounds and eating from a bowl.
+- [global_cuisines] `Tea` (vs `Steak`): Steak is a solid meat entree; Tea is a liquid hot beverage.
+- [mythology_epic] `Ambika` (vs `Amba`): Amba and Ambika are distinct mythological figures/characters with different stories.
+- [mythology_epic] `Asura` (vs `Apsara`): Apsaras are celestial nymphs, while Asuras are demons; opposite archetypes.
+- [mythology_epic] `Bhishma` (vs `Bhima`): Bhima is a warrior of immense strength; Bhishma is the venerable grandfather figure.
+- [mythology_epic] `Brahma` (vs `Bhima`): Bhima is a human hero; Brahma is a cosmic deity (Creator).
+- [mythology_epic] `Gandharva` (vs `Gandhari`): Gandhari is a human queen; Gandharvas are a class of celestial beings.
+- [mythology_epic] `Indrajit` (vs `Indra`): Indra is the king of gods; Indrajit is a specific antagonist from the Ramayana.
+- [mythology_epic] `Karna` (vs `Arjuna`): Arjuna and Karna are rival warriors with distinct legendary skills and weapons.
+- [mythology_epic] `Kurma` (vs `Kubera`): Kubera is the god of wealth; Kurma is the turtle avatar of Vishnu.
+- [mythology_epic] `Lakshmi` (vs `Lakshmana`): Lakshmana is a human prince; Lakshmi is a supreme goddess.
+- [mythology_epic] `Radha` (vs `Brahma`): Brahma is the creator god; Radha is the divine consort of Krishna.
+- [mythology_epic] `Rama` (vs `Amba`): Amba is a female character from the Mahabharata; Rama is a major deity/hero.
+- [mythology_epic] `Sahadeva` (vs `Kamadeva`): Kamadeva is the god of desire; Sahadeva is one of the Pandava brothers.
+- [mythology_epic] `Shani` (vs `Shakuni`): Shakuni is a scheming mortal character; Shani is a planetary deity.
+- [mythology_epic] `Shanidev` (vs `Sahadeva`): Sahadeva is a mortal prince; Shanidev is a deity.
+- [mythology_epic] `Surya` (vs `Asura`): Asuras are demons; Surya is the sun god.
+- [mythology_epic] `Vali` (vs `Kali`): Kali is a goddess; Vali is a monkey king.
+- [mythology_epic] `Valmiki` (vs `Vali`): Vali is a warrior/king; Valmiki is a sage/author.
+- [mythology_epic] `Varaha` (vs `Radha`): Radha is a female deity; Varaha is an animal-headed avatar of Vishnu.
+- [mythology_epic] `Varuna` (vs `Arjuna`): Arjuna is a human archer; Varuna is the deity of the oceans.
+- [mythology_epic] `Yaksha` (vs `Vyasa`): Vyasa is a sage; Yakshas are a class of semi-divine nature spirits.
+- [mythology_epic] `Yama` (vs `Amba`): Amba is a mortal character; Yama is the god of death.
+- [kollywood_heroes] `Jayasurya` (vs `Jayaram`): These are two distinct South Indian actors with different public personas and filmographies.
+- [kollywood_heroes] `Manivannan` (vs `Manikandan`): Manikandan and Manivannan are two separate actors; they share no common identity for charades purposes.
+- [kollywood_heroes] `Sivakumar` (vs `Sasikumar`): Sasikumar and Sivakumar are two distinct actors from different generations of Tamil cinema.
+- [kollywood_heroes] `Suriya Sivakumar` (vs `Sasikumar`): Sasikumar and Suriya Sivakumar are two separate individuals with distinct acting careers.
+- [kollywood_heroes] `Vikranth` (vs `Vijayakanth`): Vijayakanth and Vikranth are two different actors; their names are distinct and represent separate people.
+- [funny_situations] `Awkward wave back` (vs `Awkward wave`): Both involve awkward waving, but the interaction dynamic (initiating vs. responding) creates a different acting prompt.
+- [funny_situations] `Getting haircut gone wrong` (vs `Getting haircut`): The outcome (normal vs. bad experience) changes the emotional expression and physical actions required.
+- [funny_situations] `Opening champagne bottle wrong` (vs `Opening a champagne bottle`): The comedic element of it going wrong alters the performance significantly from a standard action.
+- [funny_situations] `Painting a wall` (vs `Catching a ball`): These are completely different actions with no shared conceptual or physical performance overlap.
+- [funny_situations] `Petting a dog` (vs `Getting a wedgie`): No thematic or physical similarity between the two concepts.
+- [funny_situations] `Putting on a tie` (vs `Cutting own hair`): Completely unrelated activities.
+- [funny_situations] `Spilling coffee on shirt` (vs `Spilling coffee`): Spilling coffee is the general action; spilling it on a shirt introduces a specific focus on the clothing/stain reaction.
+- [funny_situations] `Surprise party fail` (vs `Surprise party`): The 'fail' aspect introduces a shift in mood and performance from the standard surprise event.
+- [funny_situations] `Talking to self` (vs `Caught talking to self`): One focuses solely on the act of talking to oneself, the other includes the reactive social embarrassment of being caught.
+- [funny_situations] `Waking up late for work` (vs `Waking up late`): Waking up late is the general state; adding 'for work' adds context that dictates the urgency and desperation of the acting.
+- [tamil_punch] `Appo` (vs `Appa`): These are distinct proper nouns/terms with no shared semantic acting intent.
+- [tamil_punch] `Edhukku` (vs `Edhu`): Both are Tamil question-based phrases, but 'Edhu' (Which) and 'Edhukku' (Why) require different emotional expressions.
+- [tamil_punch] `Ennatha solla` (vs `Enna Da Solra`): Both express disbelief or frustration, but have different linguistic nuances and performative tones.
+- [tamil_punch] `Eppo` (vs `Appo`): 'Appo' (Then/That time) and 'Eppo' (When) are distinct temporal concepts.
+- [tamil_punch] `Ippo` (vs `Appo`): 'Appo' (Then) vs 'Ippo' (Now) refer to opposite ends of the temporal spectrum.
+- [tamil_punch] `Kedi` (vs `Epdi`): 'Epdi' (How) is a question; 'Kedi' (Villain/Rascal) is a noun.
+- [tamil_punch] `Nanbenda` (vs `Nanba`): 'Nanba' is a simple address for a friend; 'Nanbenda' is a specific cultural reference/slang implying deep friendship.
+- [tamil_punch] `Poi` (vs `Po`): 'Po' (Go - imperative) vs 'Poi' (Lie - noun/verb).
+- [tamil_punch] `Poidu` (vs `Poi`): Both relate to the concept of 'lying', but 'Poi' is the concept of a lie, while 'Poidu' is the act of leaving.
+- [tamil_punch] `Summa` (vs `Semma`): 'Semma' (Awesome) and 'Summa' (Just/Idle) have opposite meanings and acting cues.
+- [tamil_punch] `Suriya` (vs `Sura`): Refers to a specific movie/animal (Sura) and a specific actor (Suriya).
+- [tamil_punch] `Thalaivar Mass` (vs `Enna thalaiva`): Both relate to celebrity worship/mass hero tropes but capture different specific fan reactions.
+- [tamil_punch] `Vaazhga` (vs `Aaha`): 'Aaha' (Wow/Expression of joy) vs 'Vaazhga' (Long live/Blessing).
+- [tamil_punch] `Vettai` (vs `Vetri`): 'Vetri' (Victory) vs 'Vettai' (Hunting) are unrelated concepts.
+- [world_traveler] `Parthenon` (vs `Pantheon`): Although the names sound similar, they are two entirely distinct historical buildings (a temple in Rome vs. a temple in Athens) with different architectural styles and historical contexts.
+- [deep_emotions] `Content` (vs `Confident`): Confident implies self-assurance and posture, while Content implies peace and satisfaction; they are distinct emotional states.
+- [deep_emotions] `Furious` (vs `Curious`): Curious involves intrigue and discovery, whereas Furious involves anger; they represent opposite ends of the emotional spectrum.
+- [deep_emotions] `Pessimistic` (vs `Optimistic`): They are antonyms regarding outlook, but distinct acting prompts; one involves positivity and hope, the other cynicism and gloom.
+- [deep_emotions] `Resentful` (vs `Regretful`): Both are complex negative emotions, but Regretful is internal reflection/sorrow while Resentful is externalized bitterness.
+- ... and 16 more (see JSON report)
